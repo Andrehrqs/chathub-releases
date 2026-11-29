@@ -1,18 +1,18 @@
 {
-  "version": "1.5.1",
-  "date": "2026-11-29T12:32:37.904Z",
-  "notes": "Private show requests now ring a doorbell sound that is clearly different from the message pop. Corner popups close by themselves after 6 seconds (adjustable; the timer pauses while the mouse is over a popup). Tips play a sound that grows with the size of the tip (small, medium, big, whale), with its own volume and on/off switch, also on the Test screen. Every tip shows tokens and dollars together, in the chat and in the big tip popup. The Mentions filter was removed.",
+  "version": "1.5.2",
+  "date": "2026-11-29T15:01:48.966Z",
+  "notes": "Casino sound theme with recorded sounds (Classic still selectable), separate alert for exclusive/premium private requests, model profiles with a switcher, account remake checklist with autofill that never submits, automatic shifts with recap, new app icon.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.1/Nocturne-1.5.1-arm64.tar.xz",
-      "sha256": "3b3117a5cfb3e37271039b7a275be514c8de520ade0c01ca77cd445eb8aa3b3c",
-      "size": 81589384
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.2/Nocturne-1.5.2-arm64.tar.xz",
+      "sha256": "7a865cfc53df7db93a903f75c8cb94a2b107420b03090fefc8c0d15cf47fb2aa",
+      "size": 82079088
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.1/Nocturne-1.5.1-x64.tar.xz",
-      "sha256": "af240a8101b00120342bc462c6207e50f69ccfc6e366aa250066f7a82dbb157a",
-      "size": 90678420
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.2/Nocturne-1.5.2-x64.tar.xz",
+      "sha256": "17c1789ef304f583e03497ea68c6e84b43f963bc88565d50a3bacac733951fbb",
+      "size": 91178048
     }
   },
-  "signature": "gbQ1LBsCWz0GVw/zP9YDS+bljoZYEGT70ICBq4U04J2T8N63Mf0LzIzLE5/CO/5pATxqcc40w8nEMyqGA3C7Dg=="
+  "signature": "MGWHE9v8Fw/qdBuCg9ZRgyT0SpEg8ci33bb6InaxZooDdvQ69LGHoeuHSDzmkVjXxw69bcgAI7gobzeaa3tSCA=="
 }
