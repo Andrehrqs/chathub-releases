@@ -1,18 +1,18 @@
 {
-  "version": "1.4.0",
-  "date": "2026-11-24T19:35:56.048Z",
-  "notes": "New look: three switchable HUD themes (neon, glass, arcade) and a top HUD strip; big tip popups; read-only goals and menus panel; focus mode; in-room radar; quick replies per tier.",
+  "version": "1.5.0",
+  "date": "2026-11-29T12:00:46.646Z",
+  "notes": "Now called Nocturne. New chat: message bubbles with hover actions (reply, mention, copy, quick reply), clickable names, All / Tips / Mentions / Tier fans filter, jump-to-new pill, emoji picker, text size control. Tips glow by size. Corner popups with a soft sound for private requests and messages. Built-in Test screen. The app renames itself to Nocturne.app once after updating; settings and logins are kept.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.4.0/ChatHub-1.4.0-arm64.tar.xz",
-      "sha256": "d8995647ea070efb104352792a775336f7c4bceda28f0fd3cc647379b8d53268",
-      "size": 81597864
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.0/Nocturne-1.5.0-arm64.tar.xz",
+      "sha256": "9c5eab071fd576848ee016f18639f9148ee262c1af13326cb05098b3ecf5f379",
+      "size": 81584796
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.4.0/ChatHub-1.4.0-x64.tar.xz",
-      "sha256": "c55ab77691440bcf09ac8d27af03d83638366f26848503a42adc7d788d0affe5",
-      "size": 90708672
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.0/Nocturne-1.5.0-x64.tar.xz",
+      "sha256": "549dde8138507a7a5b6e1ef00819b9c31c4014fd2932919c4100a5a4dd66a2f4",
+      "size": 90675692
     }
   },
-  "signature": "7GIcXAPJIrXrJJd55wHiCkdv78qUiP7zrxSvKev1QcuGhOuuTJLbglXVRQI6iJJc5HykMEaAROJHkLgJBqbmAw=="
+  "signature": "cTYxmabFdObuHHRxukNEA8rbCsp0GtIsFQMAQmKUeQU8b5B2oaKsAiedSAJqJLLtMasIqW5FagWhTjpg3ZI3AQ=="
 }
