@@ -1,18 +1,23 @@
 {
-  "version": "1.5.2",
-  "date": "2026-11-29T15:01:48.966Z",
-  "notes": "Casino sound theme with recorded sounds (Classic still selectable), separate alert for exclusive/premium private requests, model profiles with a switcher, account remake checklist with autofill that never submits, automatic shifts with recap, new app icon.",
+  "version": "1.6.0",
+  "date": "2026-11-29T16:13:09.349Z",
+  "notes": "Windows version (installer + in-app updates), first-run tutorial and clean setup for new users, Stats and Earnings pages, big centred popup for exclusive requests, new Casino theme, fixes.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.2/Nocturne-1.5.2-arm64.tar.xz",
-      "sha256": "7a865cfc53df7db93a903f75c8cb94a2b107420b03090fefc8c0d15cf47fb2aa",
-      "size": 82079088
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-1.6.0-arm64.tar.xz",
+      "sha256": "6ecf8494e85197625ffeab37ec03a929d831dfa6199961bffbca8b4e88d61914",
+      "size": 82095264
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.2/Nocturne-1.5.2-x64.tar.xz",
-      "sha256": "17c1789ef304f583e03497ea68c6e84b43f963bc88565d50a3bacac733951fbb",
-      "size": 91178048
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-1.6.0-x64.tar.xz",
+      "sha256": "6a22773cfb087d8f5fb14ee1888e13f2ae36a34fc1b40c22e9b8a80b4ca11c50",
+      "size": 91189192
+    },
+    "win-x64": {
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-Setup-1.6.0-x64.exe",
+      "sha256": "6e761c3079ffef6c988cd0bdb6449a4ced7ecfaf3ad47bf9fb09e8e909cf24c4",
+      "size": 114545739
     }
   },
-  "signature": "MGWHE9v8Fw/qdBuCg9ZRgyT0SpEg8ci33bb6InaxZooDdvQ69LGHoeuHSDzmkVjXxw69bcgAI7gobzeaa3tSCA=="
+  "signature": "RdaNbGi/SFn9zTXa0U8upZi+I5pBGNwEbHlYjWzfS8mgCvqu9JWSUxgnKanGqLkggGymWTaBlMjm641dgerpAQ=="
 }
