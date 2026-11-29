@@ -1,14 +1,14 @@
 # Nocturne
 
-One window for room chats, tips and private messages. Free, runs on your own computer, no account.
+One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.6.0)
+## Download (v1.7.0)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.6.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-Setup-1.6.0-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.6.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-1.6.0-arm64.tar.xz) |
-| **Mac – Intel** | [Nocturne-1.6.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-1.6.0-x64.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.7.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-Setup-1.7.0-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.7.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-arm64.tar.xz) |
+| **Mac – Intel** | [Nocturne-1.7.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-x64.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself.
 
@@ -51,8 +51,31 @@ Not sure which Mac? Apple menu > **About This Mac**: "Chip: Apple M…" means Ap
 ### First start
 
 A short tutorial walks you through adding your model profile, logging in to the sites inside the app,
-spending tiers and sounds. You can skip it and reopen it any time from **Settings > Help**.
-Everything is stored only on your computer.
+Your data is stored on your computer.
+
+### Account and sync (optional)
+
+Want the same models, fans, notes and shift history on another computer? Create an account:
+
+1. **Settings > Account & sync > Create account**: type your e-mail and a password (8+ characters).
+2. On each other computer, install Nocturne and **Sign in** with the same e-mail and password.
+
+Good to know:
+
+- The first sign-in makes a backup of what is already on that computer, then uploads it.
+- Logins to the sites, cookies and room links are **never** uploaded. Sign in to the sites on each computer.
+- No internet? The app keeps working and syncs when the connection is back.
+- **Not private:** the person who runs the account server (the admin) can see account data.
+- Forgot your password? Ask the admin for a temporary password, then change it under **Settings > Account & sync**.
+
+#### Two-step sign-in (recommended)
+
+1. Install an authenticator app on your phone (Google Authenticator, Microsoft Authenticator, 1Password, Authy…).
+2. **Settings > Account & sync > Two-step sign-in > Set up**, scan the QR code with the app.
+3. Type the 6-digit code the app shows and press **Turn on**.
+
+From then on, signing in asks for the current code from the app.
+
 
 ### Updates
 
