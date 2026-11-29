@@ -1,23 +1,23 @@
 {
-  "version": "1.7.0",
-  "date": "2026-11-29T17:53:09.679Z",
-  "notes": "Optional accounts: sign in to use the same models, fans, notes and shift history on several computers (works offline, syncs later; site logins stay on each computer). Two-step sign-in with an authenticator app. Admin view for the account server. Fixes.",
+  "version": "1.8.0",
+  "date": "2026-11-29T22:11:09.303Z",
+  "notes": "Nocturne 1.8.0: Nocturne theme and sounds, Rooms screen with per-site Live/Away/Off, accept or decline privates from the popup (other rooms follow your choice), auto poster, Telegram tab, Stripchat friend requests, tip menu items, desktop notifications, live studio view, and a rebuilt viewer preview.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-arm64.tar.xz",
-      "sha256": "c5cc73b3c635a426c7bd02372731a2f0f8cfb120f1b70b25effc00f558dfe23d",
-      "size": 82108520
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-1.8.0-arm64.tar.xz",
+      "sha256": "3bb82f9582c228533fab91249f761f2d1bdb00b471f868fe42c18d1ebbefa77d",
+      "size": 82238060
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-x64.tar.xz",
-      "sha256": "9c625618d86bdbb8879bbe7fae5b6f29a3434d460f19d6da11f4f21001311d62",
-      "size": 91206684
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-1.8.0-x64.tar.xz",
+      "sha256": "ab6a73e2b3e198d66ea5c49d5b95d96fc8e32504f2fe6112a0cb7792b0d40d64",
+      "size": 91336216
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-Setup-1.7.0-x64.exe",
-      "sha256": "321f0b6992f8f0ee6e255043f146534baae917b1e73507af29efac76c87aac28",
-      "size": 114567721
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-Setup-1.8.0-x64.exe",
+      "sha256": "aa38ca8b8cf4795571c0f3e59d19f526ba16d22ed77bbb0441abb10a304cc4c8",
+      "size": 114701750
     }
   },
-  "signature": "fYwSOSPKGG030u+8iwcwIzy2R43b55ytC110wYjjQY55kPR6OJwwJOvbqAh3zSMhP6Rdp8AkJxsch+3656AxBg=="
+  "signature": "Tp8w5y6cTyQTC8nQRkzArMcujbRFix5UqRYGUwjJh/UTSjSzmohKSR1CznGIVx+9D3TffnAmPlt0SlrOSfrpAQ=="
 }
