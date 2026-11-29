@@ -2,15 +2,22 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.8.0)
+## Download (v1.8.1)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-Setup-1.8.0-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-1.8.0-arm64.tar.xz) |
-| **Mac – Intel** | [Nocturne-1.8.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-1.8.0-x64.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.1-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-Setup-1.8.1-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.1-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-1.8.1-arm64.tar.xz) |
+| **Mac – Intel** | [Nocturne-1.8.1-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-1.8.1-x64.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself.
+
+## What's new in 1.8.1
+
+- **Fits small screens** (MacBook 1280×800 and smaller): tabs that don't fit go into a **More ▾** menu, and the tab bar can also scroll sideways.
+- **Settings is always one click away**: the ⚙ button at the top right, or **⌘, / Ctrl+,**. Settings has a section list on the left; click a section to jump to it.
+- **Zoom**: **⌘ + / ⌘ − / ⌘ 0** (Windows: Ctrl). The app remembers your zoom.
+- Rooms, Stats, Tools, Test and Admin screens shrink to fit the window.
 
 ## What's new in 1.8.0
 
