@@ -1,18 +1,18 @@
 {
-  "version": "1.5.0",
-  "date": "2026-11-29T12:00:46.646Z",
-  "notes": "Now called Nocturne. New chat: message bubbles with hover actions (reply, mention, copy, quick reply), clickable names, All / Tips / Mentions / Tier fans filter, jump-to-new pill, emoji picker, text size control. Tips glow by size. Corner popups with a soft sound for private requests and messages. Built-in Test screen. The app renames itself to Nocturne.app once after updating; settings and logins are kept.",
+  "version": "1.5.1",
+  "date": "2026-11-29T12:32:37.904Z",
+  "notes": "Private show requests now ring a doorbell sound that is clearly different from the message pop. Corner popups close by themselves after 6 seconds (adjustable; the timer pauses while the mouse is over a popup). Tips play a sound that grows with the size of the tip (small, medium, big, whale), with its own volume and on/off switch, also on the Test screen. Every tip shows tokens and dollars together, in the chat and in the big tip popup. The Mentions filter was removed.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.0/Nocturne-1.5.0-arm64.tar.xz",
-      "sha256": "9c5eab071fd576848ee016f18639f9148ee262c1af13326cb05098b3ecf5f379",
-      "size": 81584796
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.1/Nocturne-1.5.1-arm64.tar.xz",
+      "sha256": "3b3117a5cfb3e37271039b7a275be514c8de520ade0c01ca77cd445eb8aa3b3c",
+      "size": 81589384
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.0/Nocturne-1.5.0-x64.tar.xz",
-      "sha256": "549dde8138507a7a5b6e1ef00819b9c31c4014fd2932919c4100a5a4dd66a2f4",
-      "size": 90675692
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.5.1/Nocturne-1.5.1-x64.tar.xz",
+      "sha256": "af240a8101b00120342bc462c6207e50f69ccfc6e366aa250066f7a82dbb157a",
+      "size": 90678420
     }
   },
-  "signature": "cTYxmabFdObuHHRxukNEA8rbCsp0GtIsFQMAQmKUeQU8b5B2oaKsAiedSAJqJLLtMasIqW5FagWhTjpg3ZI3AQ=="
+  "signature": "gbQ1LBsCWz0GVw/zP9YDS+bljoZYEGT70ICBq4U04J2T8N63Mf0LzIzLE5/CO/5pATxqcc40w8nEMyqGA3C7Dg=="
 }
