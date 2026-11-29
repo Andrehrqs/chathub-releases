@@ -2,15 +2,50 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.7.0)
+## Download (v1.8.0)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.7.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-Setup-1.7.0-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.7.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-arm64.tar.xz) |
-| **Mac – Intel** | [Nocturne-1.7.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-x64.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-Setup-1.8.0-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-1.8.0-arm64.tar.xz) |
+| **Mac – Intel** | [Nocturne-1.8.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.0/Nocturne-1.8.0-x64.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself.
+
+## What's new in 1.8.0
+
+- **Nocturne look and sounds**: a new dark theme and its own sound set, used by default on new installs.
+- **Rooms screen**: all sites side by side with the shared chat next to them. Each site has Live / Away / Back / Off buttons, plus **All live** and **All offline**.
+- **Accept or decline privates from the popup**: private and exclusive requests show **Accept** and **Decline**. You also pick what the other rooms do (stay public, go offline, or go away/BRB) and can save that as the default. Nothing is ever accepted unless you click. When the private ends, the other rooms go back to public by themselves.
+- **Auto poster**: templates and a schedule for the Chaturbate bio, the Stripchat profile, the offline status / next show, and the Stripchat feed. It fills in the text in your logged-in page and you press Save / Post yourself. It can also run when you go live and when the shift ends.
+- **Telegram tab** (optional, per model): Telegram Web inside the app with alerts for new fan messages. It never sends anything, and the login stays on this computer only (never synced).
+- **Stripchat friend requests** (Tools): sends friend requests to people in your room at a slow, random pace, using Stripchat's own Add friend button. It skips existing friends, people already asked, a never-add list and you. It has a log, Start/Stop and a test mode, and stops by itself if Stripchat shows a captcha or a limit message. It never sends messages.
+- **Tip menu items** shown next to the tip amount.
+- **Desktop notifications** for privates, exclusives and private messages while the app is in the background. Click one to jump to the right tab.
+- **Live studio view** for the admin: who is live now, shift length and earnings so far.
+- **Live preview, rebuilt**: shows what viewers actually see, per site or all side by side, muted by default.
+
+## Live preview from a blocked country (free, no VPN on your computer)
+
+If your room is blocked in your country, the viewer preview cannot load from there. Nocturne can send **only the preview window** through a proxy. Your broadcast and your logged-in site tabs never use it, and your geo-block settings stay unchanged.
+
+Free setup (about 20 minutes, once):
+
+1. Create a free **Oracle Cloud** account (cloud.oracle.com, "Start for free"). It asks for a card to check your identity, but the Always Free tier costs nothing. Choose a home region outside the blocked countries, e.g. **Germany Central (Frankfurt)** or **Netherlands Northwest (Amsterdam)**.
+2. Create a compute instance with an **Always Free** shape (VM.Standard.E2.1.Micro or Ampere A1) and Ubuntu. Download the SSH key it offers and note its public IP address.
+3. On the Mac, open **Terminal** and run (replace the key path and IP; leave the window open while you work):
+
+   ```
+   chmod 600 ~/Downloads/ssh-key.key
+   ssh -i ~/Downloads/ssh-key.key -N -D 1080 ubuntu@YOUR.VM.IP
+   ```
+
+   On Windows, run the same command in PowerShell.
+4. In Nocturne go to **Tools > Viewer preview proxy**, paste `socks5://127.0.0.1:1080` and press **Save & test**. It should show the VM's country (e.g. DE).
+5. Open **Preview** and choose **Viewer page**.
+
+Stop the Terminal command (Ctrl+C) or press **Remove** in Tools to turn the proxy off. The free tier includes 10 TB of traffic a month, far more than a preview needs. Oracle may reclaim an Always Free machine that sits almost unused for 7 days; if that happens, create it again.
+An HTTP proxy with a username and password also works (`http://user:pass@host:port`). SOCKS proxies with a password do not (the browser engine does not support them), which is why the SSH tunnel has none.
 
 ## Install guide
 
@@ -50,7 +85,7 @@ Not sure which Mac? Apple menu > **About This Mac**: "Chip: Apple M…" means Ap
 
 ### First start
 
-A short tutorial walks you through adding your model profile, logging in to the sites inside the app,
+A short tutorial walks you through adding your model profile and logging in to the sites inside the app.
 Your data is stored on your computer.
 
 ### Account and sync (optional)
