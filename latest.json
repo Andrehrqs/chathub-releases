@@ -1,23 +1,23 @@
 {
-  "version": "1.6.0",
-  "date": "2026-11-29T16:13:09.349Z",
-  "notes": "Windows version (installer + in-app updates), first-run tutorial and clean setup for new users, Stats and Earnings pages, big centred popup for exclusive requests, new Casino theme, fixes.",
+  "version": "1.7.0",
+  "date": "2026-11-29T17:53:09.679Z",
+  "notes": "Optional accounts: sign in to use the same models, fans, notes and shift history on several computers (works offline, syncs later; site logins stay on each computer). Two-step sign-in with an authenticator app. Admin view for the account server. Fixes.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-1.6.0-arm64.tar.xz",
-      "sha256": "6ecf8494e85197625ffeab37ec03a929d831dfa6199961bffbca8b4e88d61914",
-      "size": 82095264
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-arm64.tar.xz",
+      "sha256": "c5cc73b3c635a426c7bd02372731a2f0f8cfb120f1b70b25effc00f558dfe23d",
+      "size": 82108520
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-1.6.0-x64.tar.xz",
-      "sha256": "6a22773cfb087d8f5fb14ee1888e13f2ae36a34fc1b40c22e9b8a80b4ca11c50",
-      "size": 91189192
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-1.7.0-x64.tar.xz",
+      "sha256": "9c625618d86bdbb8879bbe7fae5b6f29a3434d460f19d6da11f4f21001311d62",
+      "size": 91206684
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.6.0/Nocturne-Setup-1.6.0-x64.exe",
-      "sha256": "6e761c3079ffef6c988cd0bdb6449a4ced7ecfaf3ad47bf9fb09e8e909cf24c4",
-      "size": 114545739
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.7.0/Nocturne-Setup-1.7.0-x64.exe",
+      "sha256": "321f0b6992f8f0ee6e255043f146534baae917b1e73507af29efac76c87aac28",
+      "size": 114567721
     }
   },
-  "signature": "RdaNbGi/SFn9zTXa0U8upZi+I5pBGNwEbHlYjWzfS8mgCvqu9JWSUxgnKanGqLkggGymWTaBlMjm641dgerpAQ=="
+  "signature": "fYwSOSPKGG030u+8iwcwIzy2R43b55ytC110wYjjQY55kPR6OJwwJOvbqAh3zSMhP6Rdp8AkJxsch+3656AxBg=="
 }
