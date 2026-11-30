@@ -2,15 +2,19 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.8.1)
+## Download (v1.8.2)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.1-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-Setup-1.8.1-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.1-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-1.8.1-arm64.tar.xz) |
-| **Mac – Intel** | [Nocturne-1.8.1-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-1.8.1-x64.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.2-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.2/Nocturne-Setup-1.8.2-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.2-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.2/Nocturne-1.8.2-arm64.tar.xz) |
+| **Mac – Intel** | [Nocturne-1.8.2-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.2/Nocturne-1.8.2-x64.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself.
+
+## What's new in 1.8.2 (hotfix)
+
+- **Each site tab shows only its own site.** Fixes the Streamate page showing on the Chaturbate tab, and Streamate showing behind Tools and other screens. Hidden sites stay logged in and keep reading chat as before.
 
 ## What's new in 1.8.1
 
