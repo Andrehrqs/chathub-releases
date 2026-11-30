@@ -2,21 +2,25 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.8.3)
+## Download (v1.8.4)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.3-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.3/Nocturne-Setup-1.8.3-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.3-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.3/Nocturne-1.8.3-arm64.tar.xz) |
-| **Mac – Intel** | [Nocturne-1.8.3-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.3/Nocturne-1.8.3-x64.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.4-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-Setup-1.8.4-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4) | [Nocturne-1.8.4-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-1.8.4-arm64.tar.xz) |
+| **Mac – Intel** | [Nocturne-1.8.4-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-1.8.4-x64.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself.
+
+## What's new in 1.8.4
+
+- **Exclusive private requests pop up in the middle of the screen again** (as in 1.6.0), now bigger, with the glowing edge and the style of your look. Normal private requests stay at the top left.
 
 ## What's new in 1.8.3
 
 - **Live preview inside Rooms**, above the sites and next to the shared chat, so you can watch and chat at the same time. Buttons switch between **Normal**, **Big** and **Full screen**, and between one site or **all sites side by side**. 📺 in the Rooms bar shows or hides it. The Preview tab is still there.
 - **Photo posts (Tools › Photo posts)**: add photos to Nocturne (drag them in or pick them). **1 photo** makes a Stripchat **Feed post**; **2 or more** make a Stripchat **photo album** on your profile. On Chaturbate it is always a **photo set** (Chaturbate has no single-photo post). Optional caption and album name; templates can be used as captions. Nocturne opens the page in your logged-in session and fills it in; **you check who can see it and press the final Post / Upload yourself.** A reminder asks you to confirm nothing Throne-tier goes on a free page. Photos stay on this computer (never synced).
-- **Private popups**: bigger, at the **top left**, with a **glowing edge**. Each look has its own style: Nocturne moonlit violet, Neon pink/cyan tube, Glass frosted pane, Arcade pixel frame, Casino gold marquee lights.
+- **Private popups**: bigger, at the **top left** (exclusive requests: in the middle since 1.8.4), with a **glowing edge**. Each look has its own style: Nocturne moonlit violet, Neon pink/cyan tube, Glass frosted pane, Arcade pixel frame, Casino gold marquee lights.
 - **Streamate “Private started”**: Streamate privates start without a request, so there is no Accept / Decline. A popup tells you it started, the other rooms do what you chose (stay public, go away/BRB or go offline), and they go back to public by themselves when the private ends. **Back to public now** is on the popup.
 - **Every look has its own sounds** (popups and tips). New sound sets for Neon, Glass and Arcade. The sound setting **Match the look** (the new default) follows the look you pick; you can still choose a fixed set. Volume and mute work as before.
 
