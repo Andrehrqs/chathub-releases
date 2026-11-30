@@ -1,23 +1,23 @@
 {
-  "version": "1.8.1",
-  "date": "2026-11-29T23:23:17.522Z",
-  "notes": "Nocturne 1.8.1: fits small screens (More menu for tabs, sideways scroll), Settings always reachable (gear button, Cmd/Ctrl+,) with a section list, Cmd/Ctrl +/-/0 zoom (remembered), Rooms/Stats/Tools fit narrow windows.",
+  "version": "1.8.2",
+  "date": "2026-11-30T09:59:48.282Z",
+  "notes": "Hotfix: only the site you opened is shown. Fixes the Streamate page appearing on the Chaturbate tab and behind Tools.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-1.8.1-arm64.tar.xz",
-      "sha256": "3e48379e1bd2fbca98e3f1fcd073d377844dd5664fff35f00dbc8b2511916d31",
-      "size": 82241656
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.2/Nocturne-1.8.2-arm64.tar.xz",
+      "sha256": "e74b025bf50341638b74e638e55dd9ac613877c5e299e684714512d68f4048a4",
+      "size": 82269152
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-1.8.1-x64.tar.xz",
-      "sha256": "652de340bbbdad501162a4903e62c408ffb1cf14a65d78ec251868d354a71c8d",
-      "size": 91338584
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.2/Nocturne-1.8.2-x64.tar.xz",
+      "sha256": "618ef908c41b3fe24c946fe66f1b8d01edca088407a196d60a180c89c79b2f1d",
+      "size": 91531232
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.1/Nocturne-Setup-1.8.1-x64.exe",
-      "sha256": "35377f6172e8d05f78d47596059091798b5d0b8fd48051549fac40eea5bdf601",
-      "size": 114707754
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.2/Nocturne-Setup-1.8.2-x64.exe",
+      "sha256": "6ad31e48cce8609615e1ad782f6153110faf3cbfaa1daa00f52600ff144ce928",
+      "size": 114708162
     }
   },
-  "signature": "yUsL6HLI6Wp/moJOKHPCQP7JXF/wwvtOZHW7F3NiAgRs5uICh1GdRoyEwVyDxr9d9W+8TJY/R1lOuKtmpB5ACw=="
+  "signature": "7YvHEDSqQDqESXF4YhodMe8onlDIcDAVmxzB1JldipYuSqzzTUhtUNFAaKTrwgLKQNdFxhmB2v7XW3BWRdPnDg=="
 }
