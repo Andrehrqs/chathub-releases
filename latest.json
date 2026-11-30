@@ -1,23 +1,23 @@
 {
-  "version": "1.8.3",
-  "date": "2026-11-30T10:21:41.559Z",
-  "notes": "Live preview inside Rooms, photo posts and albums, new private popups per look, Streamate 'Private started' notice, own sounds for every look.",
+  "version": "1.8.4",
+  "date": "2026-11-30T10:37:17.119Z",
+  "notes": "The exclusive private request popup is back in the middle of the screen, bigger, glowing and styled for each look. Private requests stay at the top left.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.3/Nocturne-1.8.3-arm64.tar.xz",
-      "sha256": "9b4e9eea510f278fd1a0208c5aded70c279d97bd90e060827c61eb67caf84298",
-      "size": 82532448
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-1.8.4-arm64.tar.xz",
+      "sha256": "6d346adcdb18fc9bac4ef32af8e06ce1e5856bb0211d75eae104482a65edac6d",
+      "size": 82531604
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.3/Nocturne-1.8.3-x64.tar.xz",
-      "sha256": "a20860795db797a69640bcc91c811d49618aedfa86c38a9921fe56a03f6d66b7",
-      "size": 91622384
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-1.8.4-x64.tar.xz",
+      "sha256": "90c2d8455370c5cd0799dde492a6a38d168f7496e90565f4095be8103667204a",
+      "size": 91628560
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.3/Nocturne-Setup-1.8.3-x64.exe",
-      "sha256": "55fbc7f51b4d48f4f77f40827b51805eb9e7841e72c108bd9cccdf13f9a14d16",
-      "size": 115000299
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-Setup-1.8.4-x64.exe",
+      "sha256": "78e9179b69bdc7eae6b732ca81fe475b8216fd793301b8900657f525873193ee",
+      "size": 115000114
     }
   },
-  "signature": "92flRGDDoFXJX9rWwt64RJhSEfnmCtXz4ZGEhHaMzMMjxO5KsEMXEENBqqVyIfIiHAaomQB47iKYSqxKZKb9BA=="
+  "signature": "c1z1zTHDeNgAPBkXw86tvIxz8pqedtLEQ5Enx3qZpt+n9EyRov3dA7Dq/aI7o4dwQEUxI3ZWJESjJL9gpVvqDQ=="
 }
