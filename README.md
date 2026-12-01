@@ -2,23 +2,33 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.8.5)
+## Download (v1.8.6)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.5-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-Setup-1.8.5-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.8.5-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.8.5-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.8.5-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.6-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-Setup-1.8.6-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.8.6-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.8.6-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.8.6-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around).
+
+## What's new in 1.8.6
+
+- **Site notices in the feed**: Chaturbate room subject, rules and apps, Stripchat /help and similar site info still appear in the Unified and Rooms chat, but as dimmed italic **NOTICE** rows (no username). They are not counted as messages, tips or fan activity, and they do not trigger notifications or the unread pill. Settings has a **Show site notices** toggle (on by default).
+- **Clearer empty-chat status**: when a room is connected but no real chat or tip has been seen yet, the status is **Connected – no messages yet** (instead of “Watching chat”). The compact Unified status line no longer shows the room subject.
+- **Floating Unified camera preview**: on the Unified tab the live preview is a floating panel again. Drag it by the header, resize from the edges or corners, use **Normal / Big / Full screen**, close or minimize it. Position and size are remembered per model and stay inside the window. An overlay shield is used while dragging or resizing so site pages cannot swallow the mouse. The preview no longer pushes the chat or sidebar around. Rooms still uses the in-flow preview.
+- **Guest Viewer page preview removed**: the Model / Viewer switch, the Tools preview-proxy card, and the guest viewer session are gone. Only the Model page preview (the player inside the logged-in site tab) remains. A stored viewer-proxy setting is dropped on upgrade and from settings backups.
+- **Reader debug**: copy a short reader-status report from the site ⋯ menu or from Settings, to help see which chat root the reader is attached to.
+- **Streamate camera and microphone** is unchanged from 1.8.5.
+- **macOS 11 Big Sur (Intel)** still has a **legacy** build of the same app, built with Electron 37 (the newest engine that still officially supports macOS 11). File: `Nocturne-1.8.6-legacy-mac-intel-Big-Sur-11.tar.xz`. It has its own update feed so regular users stay on the macOS 13+ build.
 
 ## What's new in 1.8.5
 
 - **Chat reader**: the app only pauses on a **visible, blocking** verification page. A hidden or inactive captcha widget on a room no longer stops chat. After the check is cleared, reading continues. On Stripchat, chat attaches to the real room messages (also when the chat is folded). The status line says what the reader is waiting for. The browser identity matches your operating system, and Chromium's own client hints are left alone.
-- **Live preview on the Unified tab**, above the combined chat (the sidebar stays on the right). Same **Normal / Big / Full screen** sizes as in Rooms. The Rooms preview and the Preview tab are unchanged.
+- **Live preview on the Unified tab** was added above the combined chat. In 1.8.6 this is a floating panel (see above). The Rooms preview and the Preview tab are unchanged.
 - **Streamate camera and microphone**, from Nocturne only on the Streamate tab. Nocturne prefers **OBS Virtual Camera** and a virtual audio device (**VB-Cable / CABLE Output** on Windows, **BlackHole** on Mac) so your built-in microphone and webcam are not chosen silently. If those virtual devices are not installed, Streamate's own picker is used. Stripchat, Chaturbate and the live preview never get the camera or microphone. See the install guide for OBS setup and the Windows / Mac permission steps.
-- **macOS 11 Big Sur (Intel)** can use a **legacy** build of the same app, built with Electron 37 (the newest engine that still officially supports macOS 11). File: `Nocturne-1.8.5-legacy-mac-intel-Big-Sur-11.tar.xz`. It has its own update feed so regular users stay on the macOS 13+ build.
+- **macOS 11 Big Sur (Intel)** can use a **legacy** build of the same app, built with Electron 37 (the newest engine that still officially supports macOS 11).
 
 ## What's new in 1.8.4
 
