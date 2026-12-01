@@ -2,16 +2,29 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.8.6)
+## Download (v1.9.0)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.8.6-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-Setup-1.8.6-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.8.6-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.8.6-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.8.6-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-Setup-1.9.0-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around).
+
+## What's new in 1.9.0
+
+- **Show mode** (the new default): during a show the main screen is only the combined chat (left), private messages (right), the floating camera preview, and a slim top bar (live state, total, last tip, start/stop show). Stats, earnings, tools, the fans tracker, templates, per-site status cards and the rest live under **More**, or in a side drawer. **Classic layout** (Settings, off by default) or **⌘⇧A** brings back the full 1.8.6 interface. Nothing is removed.
+- **One alert bar** in Show mode: a thin top line for what needs you now (private or exclusive request, private started, big tip) with one action button (Accept, Back to public, or OK). Regular PMs stay in the always-visible private-messages pane. Classic layout still uses the existing popups.
+- **Fan peek**: hover a username for a small card with total tips, last tip and notes from the fan tracker. Unknown fans are marked clearly.
+- **Spent lookup**: right-click a username or use **Check spent** on the fan card to ask **Models Helper Bot** (`@models_helper_app`) how much that name has tipped on Chaturbate and Stripchat. This uses a **separate Telegram sign-in** (not your model's Telegram tab). Nocturne only opens that bot and only sends the username. Results are shown as bot-reported totals with the time they were checked. If the bot is down, the card says **Unknown (bot did not answer)** and keeps the last good value; you can Retry, and it also retries once after a minute. Lookups are limited to about 3 per minute, cached for 24 hours, and never run in bulk. “Check new fans when they tip” is off by default.
+- **Per-site colour stripe** on each chat message in Show mode (Classic still uses the site chips).
+- **Focus switch** (⌘⇧F in Show mode): dims everything except the site you are answering. Classic keeps the older chrome-hiding focus mode.
+- **Quick replies on keys 1–9** when you are not typing (⌥1–⌥9 still work). They still only insert text, never send.
+- **Faster and lighter**: the chat feed is batched and capped, hidden site tabs do less work, and background pages are throttled. Everything from 1.8.6 still works, including the floating Unified preview, Streamate camera/mic grants, notices, and the Big Sur legacy build.
+- **Five new looks**, each with its own palette, fonts, shape, tip animation, alert-bar accent and sound pack: **Sakura Dusk**, **Sunset Drive**, **Abyss**, **After Hours**, and **High Latitude**. Motion stays cheap and respects Reduce Motion. The original looks are unchanged.
+- **macOS 11 Big Sur (Intel)** still has a **legacy** build of the same app, built with Electron 37. File: `Nocturne-1.9.0-legacy-mac-intel-Big-Sur-11.tar.xz`.
 
 ## What's new in 1.8.6
 
