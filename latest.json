@@ -1,23 +1,23 @@
 {
-  "version": "1.8.5",
-  "date": "2026-12-01T19:57:17.689Z",
-  "notes": "Chat reader only pauses on a visible blocking verification; live preview on the Unified tab; Streamate-only camera/mic preferring OBS / VB-Cable / BlackHole; macOS 11 Big Sur Intel legacy build (Electron 37) with its own update feed.",
+  "version": "1.8.6",
+  "date": "2026-12-01T21:49:17.400Z",
+  "notes": "Site notices stay in the feed as NOTICE rows (not counted as chat or tips). Empty-chat status is \"Connected – no messages yet\". The Unified camera preview is a floating panel again. The guest Viewer page preview and preview proxy are removed. Reader debug is copyable from the site menu. The macOS 11 Intel legacy build is 1.8.6-legacy.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-arm64.tar.xz",
-      "sha256": "c48bcf6f0f06b74848266e4fd3ba0cb4dc2daea6e5380d3efcd16a59661b8293",
-      "size": 82250836
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-arm64.tar.xz",
+      "sha256": "26d7ec93fe3f2b3c705c23b9642bf2d1b123e5dfb42d1d5ce1b09d4a97d3f78e",
+      "size": 82235996
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-x64.tar.xz",
-      "sha256": "b69ba305e596f579c041320149cb9c164c2236d7bf609401b08732acd578ccbe",
-      "size": 91562004
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-x64.tar.xz",
+      "sha256": "e06a46ac59629c0aa1c71d2317e5a852a0da6a97bbda90f151593aa656f95b2f",
+      "size": 91559692
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-Setup-1.8.5-x64.exe",
-      "sha256": "3fb6d5d2cc1f2291aacdbf17736cf0b4c43e34429fd38da80ac73ad8f4f69676",
-      "size": 115007859
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-Setup-1.8.6-x64.exe",
+      "sha256": "f354de5ec7fcc9bf1030991d08ea92f444e27350f2a8770d1b2bb7a0e2aa3157",
+      "size": 115010389
     }
   },
-  "signature": "CMFVHhxTWn3s+BR/X0rjfiK1cJ3iC2s30Dr8n1psT9FRibWMIzWmh/OrrnfYm0pen4OfbYZfDxZTHzkhFF8mCA=="
+  "signature": "PApTWzPc9FzFeF1iEIgJRQEQFF7EjK97X9GLuEGo5JuekFeIehzikGuaL32ffmVGKShqe45f0OIr/C0Yiam4Ag=="
 }
