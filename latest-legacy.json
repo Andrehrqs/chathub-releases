@@ -1,13 +1,13 @@
 {
-  "version": "1.8.5-legacy",
-  "date": "2026-12-01T19:57:17.732Z",
-  "notes": "macOS 11 Big Sur Intel (Electron 37). Same app as 1.8.5, own update feed so regular macOS 13+ installs are unchanged.",
+  "version": "1.8.6-legacy",
+  "date": "2026-12-01T21:49:17.443Z",
+  "notes": "macOS 11 Big Sur Intel build of Nocturne 1.8.6 (Electron 37.10.3). Same features as the regular 1.8.6 release, on a separate update feed.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "5633f6269af79ed97bf81369ad938a03ffa387f20e9993f4df5dbcf871fa5bab",
-      "size": 75622940
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "2d0355da61b8c3cc3d252b95edae5d7093425a033e0fe52d63e5ff188eaf0b53",
+      "size": 75617648
     }
   },
-  "signature": "i8ks3y9VCNh8htbWLG710EyCGYl0W1J9ZXT0hxXK4qLOtKdhllKqV6NLG6Px2jaqFre8Iz4b0Skd4sekeaD6AA=="
+  "signature": "NUOixU7Q3zjyY5ZAS5EeRN5p5nPgX5tf8KDopOTRHPWdNJ6Pv6C7L32wl8RkvB89k90NNzpjlRjPYo8HXSexDA=="
 }
