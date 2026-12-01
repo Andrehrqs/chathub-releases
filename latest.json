@@ -1,23 +1,23 @@
 {
-  "version": "1.8.6",
-  "date": "2026-12-01T21:49:17.400Z",
-  "notes": "Site notices stay in the feed as NOTICE rows (not counted as chat or tips). Empty-chat status is \"Connected – no messages yet\". The Unified camera preview is a floating panel again. The guest Viewer page preview and preview proxy are removed. Reader debug is copyable from the site menu. The macOS 11 Intel legacy build is 1.8.6-legacy.",
+  "version": "1.9.0",
+  "date": "2026-12-01T22:39:00.584Z",
+  "notes": "Show mode is the new default (chat, private messages, floating preview, slim bar). Classic layout or ⌘⇧A restores the full UI. Alert bar, fan peek, spent lookup via Models Helper Bot, per-site colour stripes, Focus switch, keys 1–9, a faster feed, and five new looks (Sakura Dusk, Sunset Drive, Abyss, After Hours, High Latitude).",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-arm64.tar.xz",
-      "sha256": "26d7ec93fe3f2b3c705c23b9642bf2d1b123e5dfb42d1d5ce1b09d4a97d3f78e",
-      "size": 82235996
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-arm64.tar.xz",
+      "sha256": "ef760b496df4193bed3a341af030783a71b27a00870bac65ae65d9203f403f98",
+      "size": 82388944
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-1.8.6-x64.tar.xz",
-      "sha256": "e06a46ac59629c0aa1c71d2317e5a852a0da6a97bbda90f151593aa656f95b2f",
-      "size": 91559692
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-x64.tar.xz",
+      "sha256": "2d76bfd533f83177cb545f68235866b08c6d90ae3397d4373f3ce009b2e5fd69",
+      "size": 91703044
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.6/Nocturne-Setup-1.8.6-x64.exe",
-      "sha256": "f354de5ec7fcc9bf1030991d08ea92f444e27350f2a8770d1b2bb7a0e2aa3157",
-      "size": 115010389
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-Setup-1.9.0-x64.exe",
+      "sha256": "15bb130d3e9d14f55c468fe74a2ee471ac9bddf6ec973ee58215285eee9b3572",
+      "size": 115156261
     }
   },
-  "signature": "PApTWzPc9FzFeF1iEIgJRQEQFF7EjK97X9GLuEGo5JuekFeIehzikGuaL32ffmVGKShqe45f0OIr/C0Yiam4Ag=="
+  "signature": "5ORfzGeyb9NUz/4ncozYZmQKt3OqKdcguFIFhdOqd9RwoU7fU8mZo/vnHoeguQPtZnewxA0lci1KXaR1GLt/BQ=="
 }
