@@ -1,23 +1,23 @@
 {
-  "version": "1.8.4",
-  "date": "2026-11-30T10:37:17.119Z",
-  "notes": "The exclusive private request popup is back in the middle of the screen, bigger, glowing and styled for each look. Private requests stay at the top left.",
+  "version": "1.8.5",
+  "date": "2026-12-01T19:57:17.689Z",
+  "notes": "Chat reader only pauses on a visible blocking verification; live preview on the Unified tab; Streamate-only camera/mic preferring OBS / VB-Cable / BlackHole; macOS 11 Big Sur Intel legacy build (Electron 37) with its own update feed.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-1.8.4-arm64.tar.xz",
-      "sha256": "6d346adcdb18fc9bac4ef32af8e06ce1e5856bb0211d75eae104482a65edac6d",
-      "size": 82531604
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-arm64.tar.xz",
+      "sha256": "c48bcf6f0f06b74848266e4fd3ba0cb4dc2daea6e5380d3efcd16a59661b8293",
+      "size": 82250836
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-1.8.4-x64.tar.xz",
-      "sha256": "90c2d8455370c5cd0799dde492a6a38d168f7496e90565f4095be8103667204a",
-      "size": 91628560
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-1.8.5-x64.tar.xz",
+      "sha256": "b69ba305e596f579c041320149cb9c164c2236d7bf609401b08732acd578ccbe",
+      "size": 91562004
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.4/Nocturne-Setup-1.8.4-x64.exe",
-      "sha256": "78e9179b69bdc7eae6b732ca81fe475b8216fd793301b8900657f525873193ee",
-      "size": 115000114
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.8.5/Nocturne-Setup-1.8.5-x64.exe",
+      "sha256": "3fb6d5d2cc1f2291aacdbf17736cf0b4c43e34429fd38da80ac73ad8f4f69676",
+      "size": 115007859
     }
   },
-  "signature": "c1z1zTHDeNgAPBkXw86tvIxz8pqedtLEQ5Enx3qZpt+n9EyRov3dA7Dq/aI7o4dwQEUxI3ZWJESjJL9gpVvqDQ=="
+  "signature": "CMFVHhxTWn3s+BR/X0rjfiK1cJ3iC2s30Dr8n1psT9FRibWMIzWmh/OrrnfYm0pen4OfbYZfDxZTHzkhFF8mCA=="
 }
