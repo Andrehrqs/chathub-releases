@@ -1,13 +1,13 @@
 {
-  "version": "1.9.3-legacy",
-  "date": "2026-12-02T09:34:30.008Z",
-  "notes": "Nocturne 1.9.3 — live view for Nocturne Streamer\n\nThe main app can now publish a live, minimal view of the rooms over the same Synced account, so the new Nocturne Streamer app can show chat, tip and request cards, and a large TYPING banner for the room that is being typed in. The words being typed are never sent. Private messages, drafts, passwords and cookies stay on the computer that is signed into the cam sites.\n\nA new Settings toggle, “Nocturne Streamer live view”, turns this on (it turns on by itself the first time a Streamer app connects; you can turn it off).\n\nNocturne Streamer is a separate app, with its own installer and update feed, so existing Nocturne installs keep updating as before. It never opens a cam site. Theme, sound pack and volume can be chosen there; cards dismiss with Escape.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.9.4-legacy",
+  "date": "2026-12-02T10:08:49.615Z",
+  "notes": "Nocturne 1.9.4 — Nocturne Streamer 1.0.1\n\nNocturne Streamer now splits public chat and private messages into two areas. Platform names (Chaturbate, Stripchat, and the rest) are no longer shown; rooms are told apart with a small colour dot.\n\nWhen you type in a private message, the Streamer banner says TYPING to that person (the username only — the words being typed are never sent) and that thread is highlighted, including your own sent messages. Typing in public chat still shows a plain TYPING banner, with public chat highlighted.\n\nTip lines and big-tip cards on Streamer show both the token amount and the US-dollar price (for example 300 tokens · $15.00), using the same conversion as the main app.\n\nThe live-view relay in the main app now sends private-message thread lines and the typying recipient. Drafts, cookies and secrets are still not sent. Existing Nocturne installs keep using the same update feeds as before.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.4-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.1-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "c1011b5614d7eacdc2ef88a4d6366caa85c2369cd11a1e8f16947f08f8ec46fb",
-      "size": 79019700
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.4/Nocturne-1.9.4-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "40b6acfd2de15315c8da1ac3c93fd8ad1d755b3c07c6c7b4e3df5693b503a9dc",
+      "size": 79027952
     }
   },
-  "signature": "fhcudztUs/pzkiCLZu9YRKthuNZ2rX53kMZ5BlV7I/HodZXa0njLjCkDepiPngablBlfzYuxjRaB2gZTd1+wAg=="
+  "signature": "1C9tYoYSli/NnNvAcZskYuRaureYznFnuKSzCDV6Lbef34WQ6iUoiy990TV93/z6AZ4XGRqt8k1hzzqZ3G9lCg=="
 }
