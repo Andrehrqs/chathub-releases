@@ -1,23 +1,23 @@
 {
-  "version": "1.9.1",
-  "date": "2026-12-02T00:53:32.890Z",
-  "notes": "Themes stay on the look you picked (sync no longer snaps back to Nocturne). Every look has a new synthesised sound pack, full-screen celebrations for big/epic tips and exclusive requests, a Show-mode private-message reply box, and a live TYPING overlay between computers that share the same Synced account. Contrast, the reply dock, and request cards are polished. Spent lookup is unchanged (Models Helper Bot on Telegram).",
+  "version": "1.9.2",
+  "date": "2026-12-02T07:42:39.846Z",
+  "notes": "Nocturne 1.9.2 — themes, sounds, celebrations, and mid-screen request cards\n\nEach look is now its own product, not just a recolour. Fonts, shapes, token badges, edge glow, mid-screen request cards, celebrations and sound packs are unique to each theme. Two new looks: Christmas and Cat Nap (optional wandering cats along the right-hand edge; turn them off or change the count in Settings).\n\nSound packs no longer sound alike. Every theme has a full, distinct set. You can keep Match the look, pick a pack independently, or assign your own audio file per event.\n\nThe Show-mode top accept bar is gone. Exclusive requests, private-show requests and big tips appear as a mid-screen card (accept / decline, countdown, amount, user and site) that stays clear of the reply box and the side private-messages pane. Cards are queued. Enter accepts and Escape dismisses (both can be turned off in Settings).\n\nCelebrations are unique per look. Big tips show the mid-screen card and the celebration. Exclusive and private requests use the card only. Epic and whale tips last longer; Reduce Motion still falls back to a banner.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the same app: Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-arm64.tar.xz",
-      "sha256": "7aa61173f6b9f8b90f275cd26ebb36b65bb601c291f97f6da699c43fc564c967",
-      "size": 83546968
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-arm64.tar.xz",
+      "sha256": "22f23dc8142b3e76c5f5b70d8eea5f353144065f4d70f031dc6891bb6d7342c3",
+      "size": 85654616
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-x64.tar.xz",
-      "sha256": "a4f75999db42bb020699380e833ef81624dbf5221f9fae1ede0275f7fc423a09",
-      "size": 92851560
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-x64.tar.xz",
+      "sha256": "e84e357d873f581493990a8efd55e91fbc080be1d3c7101f545fece4afdf1be9",
+      "size": 94947132
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-Setup-1.9.1-x64.exe",
-      "sha256": "2aca3da08e8307342a3e9fcdd5949fab68042f7fd6714ec1870500e6d278e3e1",
-      "size": 116319765
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-Setup-1.9.2-x64.exe",
+      "sha256": "1cf9a75d8ceb558fbcbbf18dfafad33ff695d3832220585560dbdc8fe4b5543f",
+      "size": 118460471
     }
   },
-  "signature": "UliFt/Pa8IEPeABvSR2wvLlmZmDz2u18LByRmL9q9Oxli9HK+b1RyUk4tj7QiPbxzAES2lF7PuBWHhK+HpidCA=="
+  "signature": "USJaTq77jtFGgy0qFpxSxLwTTPFtIUWKrT1EWGkFPFrPHkqf6bStiJwLS76YJLLnRDRBTe+15vPhrd2FEzgvCQ=="
 }
