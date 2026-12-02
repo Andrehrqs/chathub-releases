@@ -1,23 +1,23 @@
 {
-  "version": "1.9.5",
-  "date": "2026-12-02T10:53:38.174Z",
-  "notes": "Nocturne 1.9.5 — Nocturne Streamer 1.0.2\n\nWhen a private show starts, Nocturne Streamer now stays in that show: a clear IN PRIVATE bar appears at the top (with the other person's username, never a platform name), and the screen shows only the messages from that private — including your own. Public chat and the private-messages list are hidden until the show ends, then the usual split view comes back on its own.\n\nTyping during a private show still raises a plain TYPING banner and highlights that private feed. The words being typed are never sent. Tips still pop up with both the token amount and the US-dollar price (for example 300 tokens · $15.00).\n\nThe live-view relay in the main app now also sends whether a private show is on, and keeps that state renewed on the heartbeat. Drafts, cookies and secrets are still not sent. If the end event is missed or the main app goes offline, Streamer leaves the private view automatically so it cannot get stuck. Existing Nocturne installs keep using the same update feeds as before.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.10.0",
+  "date": "2026-12-02T12:11:46.171Z",
+  "notes": "Nocturne 1.10.0 — Nocturne Streamer 1.1.0\n\nShow Floor is the new default Show-mode layout: quieter chrome, one money figure plus an hourly rate and a pace readout (tips per hour and time since the last tip). Tips, joins and new private messages go to a reserved activity rail instead of a toast pile. Mid-screen cards remain the only overlay; the rail pauses while a card is up. The floating camera preview is a small picture-in-picture kept below the tab bar.\n\nPrivate messages stay on the side, with a compact conversation list and their own reply box. ⌘K opens a command menu. Cues — short messages such as “say thanks”, “go private” or “slow down” — appear as a large card on Nocturne Streamer and auto-dismiss. When a big spender joins, a whale card shows last tips and fan tier only from verified data. Short pinned fan notes sit next to messages (they are never relayed). End show recap now also lists earnings, top tippers, and fans who asked questions.\n\nNocturne Streamer 1.1.0 displays those cues and adds a themed Sudoku (top bar or Alt+S) for a short break: three difficulties, notes, hints and a timer, generated on the computer with no network. It never covers TYPING, cues, mid-cards, the private bar or the connection pill, and it hides itself when a private show starts or a cue arrives. The board follows the current look, with a small studio flourish and that look's sound pack on a correct digit and on a finish.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-arm64.tar.xz",
-      "sha256": "cd0e7bdcce83c26996fbae6c549c3703a5195edaa2a2776ba84c35efa5460949",
-      "size": 85654020
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-arm64.tar.xz",
+      "sha256": "450fa9c561ccda46cab54ed91530726de7dbc0c85684d7ffa41bdddf94fe7555",
+      "size": 85679060
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-x64.tar.xz",
-      "sha256": "7fc4678421131ffceee3040fd62bc492fbbe18c7360703f42dd864f048dc2e49",
-      "size": 94966444
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-x64.tar.xz",
+      "sha256": "7ab21ba63775567db53c1b80f2ff375b32727b870bcd6e9bed6168f8682ca67e",
+      "size": 94975708
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-Setup-1.9.5-x64.exe",
-      "sha256": "676db6b499773599c055d3cbe2e61ed4aec693dc7b787397757fa4fe23318e31",
-      "size": 118483525
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-Setup-1.10.0-x64.exe",
+      "sha256": "e72d3ae6d5ecadcb01eda186972543718062adf94336c0f4f4bf28897a2ef81b",
+      "size": 118506324
     }
   },
-  "signature": "C8Mx5A7WzPLqgSxRHXFdcJ3b2wbuuYRxCPBeDIu+kpUabiZSonoMovsl4ITkweDDiQ4Crc1Hp2i4pEGJs/8wBA=="
+  "signature": "w912+t+TzXyAbN+Dgp8wDE9UcmINGeL2Fx235eVA2p5cHYfcpsCABYtyv8v9hd8+P6NrtOTnXrgpG6+8yr1RDw=="
 }
