@@ -1,13 +1,13 @@
 {
-  "version": "1.9.5-legacy",
-  "date": "2026-12-02T10:53:38.223Z",
-  "notes": "Nocturne 1.9.5 — Nocturne Streamer 1.0.2\n\nWhen a private show starts, Nocturne Streamer now stays in that show: a clear IN PRIVATE bar appears at the top (with the other person's username, never a platform name), and the screen shows only the messages from that private — including your own. Public chat and the private-messages list are hidden until the show ends, then the usual split view comes back on its own.\n\nTyping during a private show still raises a plain TYPING banner and highlights that private feed. The words being typed are never sent. Tips still pop up with both the token amount and the US-dollar price (for example 300 tokens · $15.00).\n\nThe live-view relay in the main app now also sends whether a private show is on, and keeps that state renewed on the heartbeat. Drafts, cookies and secrets are still not sent. If the end event is missed or the main app goes offline, Streamer leaves the private view automatically so it cannot get stuck. Existing Nocturne installs keep using the same update feeds as before.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.10.0-legacy",
+  "date": "2026-12-02T12:11:46.221Z",
+  "notes": "Nocturne 1.10.0 — Nocturne Streamer 1.1.0\n\nShow Floor is the new default Show-mode layout: quieter chrome, one money figure plus an hourly rate and a pace readout (tips per hour and time since the last tip). Tips, joins and new private messages go to a reserved activity rail instead of a toast pile. Mid-screen cards remain the only overlay; the rail pauses while a card is up. The floating camera preview is a small picture-in-picture kept below the tab bar.\n\nPrivate messages stay on the side, with a compact conversation list and their own reply box. ⌘K opens a command menu. Cues — short messages such as “say thanks”, “go private” or “slow down” — appear as a large card on Nocturne Streamer and auto-dismiss. When a big spender joins, a whale card shows last tips and fan tier only from verified data. Short pinned fan notes sit next to messages (they are never relayed). End show recap now also lists earnings, top tippers, and fans who asked questions.\n\nNocturne Streamer 1.1.0 displays those cues and adds a themed Sudoku (top bar or Alt+S) for a short break: three difficulties, notes, hints and a timer, generated on the computer with no network. It never covers TYPING, cues, mid-cards, the private bar or the connection pill, and it hides itself when a private show starts or a cue arrives. The board follows the current look, with a small studio flourish and that look's sound pack on a correct digit and on a finish.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "acf3a60fd9a67583ea0e47f5d2a40857159d64904aeeed7ca19975756cf03a62",
-      "size": 79039172
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "00e84fd48589fb24207aa718759ad8912d7c678f490207ccb85e95f21b60a0fa",
+      "size": 79057416
     }
   },
-  "signature": "iWkPwerMQ4qxL4hUySib5+qzYSEXaLxGews2y+1SBfcH/iV05hy8qvt6X6eiIZR2sjjYMyN9dlx+fVbvX3QeBw=="
+  "signature": "cZWA696hDld8uPIsptNXNgnFnJJ0Nlrx4G3IzgjF0mCJdP+vhQywWx3yytNbFCcM5V20GL+BriRt/gZXupSRDw=="
 }
