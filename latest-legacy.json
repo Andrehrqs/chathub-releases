@@ -1,13 +1,13 @@
 {
-  "version": "1.9.2-legacy",
-  "date": "2026-12-02T07:42:39.886Z",
-  "notes": "Nocturne 1.9.2 — themes, sounds, celebrations, and mid-screen request cards\n\nEach look is now its own product, not just a recolour. Fonts, shapes, token badges, edge glow, mid-screen request cards, celebrations and sound packs are unique to each theme. Two new looks: Christmas and Cat Nap (optional wandering cats along the right-hand edge; turn them off or change the count in Settings).\n\nSound packs no longer sound alike. Every theme has a full, distinct set. You can keep Match the look, pick a pack independently, or assign your own audio file per event.\n\nThe Show-mode top accept bar is gone. Exclusive requests, private-show requests and big tips appear as a mid-screen card (accept / decline, countdown, amount, user and site) that stays clear of the reply box and the side private-messages pane. Cards are queued. Enter accepts and Escape dismisses (both can be turned off in Settings).\n\nCelebrations are unique per look. Big tips show the mid-screen card and the celebration. Exclusive and private requests use the card only. Epic and whale tips last longer; Reduce Motion still falls back to a banner.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the same app: Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.9.3-legacy",
+  "date": "2026-12-02T09:34:30.008Z",
+  "notes": "Nocturne 1.9.3 — live view for Nocturne Streamer\n\nThe main app can now publish a live, minimal view of the rooms over the same Synced account, so the new Nocturne Streamer app can show chat, tip and request cards, and a large TYPING banner for the room that is being typed in. The words being typed are never sent. Private messages, drafts, passwords and cookies stay on the computer that is signed into the cam sites.\n\nA new Settings toggle, “Nocturne Streamer live view”, turns this on (it turns on by itself the first time a Streamer app connects; you can turn it off).\n\nNocturne Streamer is a separate app, with its own installer and update feed, so existing Nocturne installs keep updating as before. It never opens a cam site. Theme, sound pack and volume can be chosen there; cards dismiss with Escape.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "8071d78dc56557cedd040687eeb43b6c8da379a775928fde45de8c7db6d18ddf",
-      "size": 78986384
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "c1011b5614d7eacdc2ef88a4d6366caa85c2369cd11a1e8f16947f08f8ec46fb",
+      "size": 79019700
     }
   },
-  "signature": "Bqu3Vx4RDEPxKHJ7TpcocYnRlSA+p0faAw75cKikg/cdJACukgQBz8WnL/5Tt3CTIBMyvt3E26UMxmFSBWPqDA=="
+  "signature": "fhcudztUs/pzkiCLZu9YRKthuNZ2rX53kMZ5BlV7I/HodZXa0njLjCkDepiPngablBlfzYuxjRaB2gZTd1+wAg=="
 }
