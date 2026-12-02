@@ -1,13 +1,13 @@
 {
-  "version": "1.9.1-legacy",
-  "date": "2026-12-02T00:53:32.933Z",
-  "notes": "macOS 11 Big Sur Intel build of Nocturne 1.9.1 (Electron 37.10.3). Same features as the regular 1.9.1 release, on a separate update feed.",
+  "version": "1.9.2-legacy",
+  "date": "2026-12-02T07:42:39.886Z",
+  "notes": "Nocturne 1.9.2 — themes, sounds, celebrations, and mid-screen request cards\n\nEach look is now its own product, not just a recolour. Fonts, shapes, token badges, edge glow, mid-screen request cards, celebrations and sound packs are unique to each theme. Two new looks: Christmas and Cat Nap (optional wandering cats along the right-hand edge; turn them off or change the count in Settings).\n\nSound packs no longer sound alike. Every theme has a full, distinct set. You can keep Match the look, pick a pack independently, or assign your own audio file per event.\n\nThe Show-mode top accept bar is gone. Exclusive requests, private-show requests and big tips appear as a mid-screen card (accept / decline, countdown, amount, user and site) that stays clear of the reply box and the side private-messages pane. Cards are queued. Enter accepts and Escape dismisses (both can be turned off in Settings).\n\nCelebrations are unique per look. Big tips show the mid-screen card and the celebration. Exclusive and private requests use the card only. Epic and whale tips last longer; Reduce Motion still falls back to a banner.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the same app: Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "fb42b347ea4c8fe34ac3815e94b627a3f90c57005e883bcc6d1763cf0b6a9037",
-      "size": 76898688
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "8071d78dc56557cedd040687eeb43b6c8da379a775928fde45de8c7db6d18ddf",
+      "size": 78986384
     }
   },
-  "signature": "YP/vyuMF0tAwjo3W+SyxXTY/EphdLJT+gvJXCd45EamIWvIjsApqmLZPPO7abV4rhF3msIyPi/TANc+cVoM2DA=="
+  "signature": "Bqu3Vx4RDEPxKHJ7TpcocYnRlSA+p0faAw75cKikg/cdJACukgQBz8WnL/5Tt3CTIBMyvt3E26UMxmFSBWPqDA=="
 }
