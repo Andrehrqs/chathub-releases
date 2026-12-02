@@ -1,23 +1,23 @@
 {
-  "version": "1.11.0",
-  "date": "2026-12-02T13:12:07.361Z",
-  "notes": "Nocturne 1.11.0 — Nocturne Streamer 1.3.0\n\nThree new looks: Velvet Lounge, Rainy Window, and Retro Terminal. Choose Compact, Normal or Roomy spacing. Make a custom look (saved only if text contrast is at least 4.5:1). A soft mood glow follows the tips. Streamer has the same looks, spacing and custom-look maker. Sudoku stays readable on every look. Show Floor is unchanged.",
+  "version": "1.11.1",
+  "date": "2026-12-02T15:42:15.594Z",
+  "notes": "Nocturne 1.11.1 — joins are not counted as tips\n\nWhen someone enters the room, that line stays a quiet join. It is not added to tokens received, the show total, pace, time since the last tip, the whale card, the after-show recap, or tip alerts on the live view. Real tips still count as before, including 1-token tips and amounts written with a comma (for example 1,000).",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-arm64.tar.xz",
-      "sha256": "5af37ca0c1017148206e74829a3725239d6798210dc3a7eaca3253a92557eb8d",
-      "size": 86143992
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-arm64.tar.xz",
+      "sha256": "fd712bdc2cca976014dad5e1fe218d9c95be5a51e609361ed122f3b4551a1724",
+      "size": 86153448
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-x64.tar.xz",
-      "sha256": "b7d36acddd4b99662a28f7bcd90f3d3c0446700542871c913bcee7d63239c651",
-      "size": 95440928
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-x64.tar.xz",
+      "sha256": "a0ff6436bdfbcd443354de303fe3a943fc89dc98d7c13f3b84a5b06b1e3b5680",
+      "size": 95448428
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-Setup-1.11.0-x64.exe",
-      "sha256": "d135ff8e4be923c1f1b8d2e9889f57f3766451f7e12c71d43cfee10a1fbddaef",
-      "size": 118970080
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-Setup-1.11.1-x64.exe",
+      "sha256": "c426044cb35340ad3bebbdfdc510d986e418908a2a703ae4a77ae01f0d53fed6",
+      "size": 118974750
     }
   },
-  "signature": "B8w7SxOsOGbABnlATHHrkTgb0wklY/eyUz6cQy9e562H+pYGEnVog9tz0L/U41Q12xefXZZIIQ5aBbROyXrNAw=="
+  "signature": "8u09LKLEtGafeK0qDGpYTwb9mkpi3CkQkYKKEzlLmo66m2yVLleEHqEBFsJ71RcwZDq3oJoOkTzhACeYuWRUDg=="
 }
