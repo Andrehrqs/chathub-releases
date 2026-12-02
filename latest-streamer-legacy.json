@@ -1,13 +1,13 @@
 {
-  "version": "1.3.0",
-  "date": "2026-12-02T13:12:07.461Z",
-  "notes": "Nocturne Streamer 1.3.0 — skins\n\nThe same three new looks, Compact / Normal / Roomy spacing, mood glow, and a custom-look maker as the main 1.11.0 app. Sudoku stays readable on every look. Live preview from 1.2.0 is unchanged.",
+  "version": "1.3.1",
+  "date": "2026-12-02T13:46:54.778Z",
+  "notes": "Nocturne Streamer 1.3.1 — always on top, Lock, and a visible update button\n\nThe Streamer window now stays on top by default (including for existing installs), at the strongest macOS window level, on every workspace and over full-screen apps. It puts itself back after being buried, after a display change, or after the computer wakes. An optional Lock covers the screen; leave it with Control-Option-Shift-L (Escape and Full screen will not leave Lock). The top bar shows the app version, with Check for updates / Update now using the Streamer feed. The main Nocturne app is still 1.11.0.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.0/Nocturne-Streamer-1.3.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "b17be24d673c703e72cb04a62d49d64afde883bd60d8f889ee41f6c5f1822581",
-      "size": 79478916
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.1/Nocturne-Streamer-1.3.1-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "58b00514559c5711c234d128dc92f303a4bb147391e0006b7ec540968e620ad3",
+      "size": 79483508
     }
   },
-  "signature": "ez2chiKC1BSR4UQz10B8gGhZxUSY3eytjYJrWivwnIZi8oxBJiJC0Wm8jlFdlVQFpluM1OshgcSHDcf7BPE/Aw=="
+  "signature": "w+WBb634oZ55xjIE0flhu48Ld1qDJ0q2BiQQbuikxo2WXEvIpkihEOl4AVYPGUdtlEjnZ6+YHc6Gymr7eiI3DA=="
 }
