@@ -1,13 +1,13 @@
 {
-  "version": "1.0.2",
-  "date": "2026-12-02T10:53:38.259Z",
-  "notes": "Nocturne Streamer 1.0.2 (macOS 11 Big Sur, Intel)\n\nDuring a private show the screen now stays on that show: a clear IN PRIVATE bar, and only the messages from that private (including your own). Public chat and the private-messages list are hidden until the show ends, then the usual split view returns on its own. Typing still shows a plain TYPING banner. Tips still show tokens and the US-dollar price. If the end event is missed or the main app goes offline, this view cannot get stuck.",
+  "version": "1.1.0",
+  "date": "2026-12-02T12:11:46.264Z",
+  "notes": "Nocturne 1.10.0 — Nocturne Streamer 1.1.0\n\nShow Floor is the new default Show-mode layout: quieter chrome, one money figure plus an hourly rate and a pace readout (tips per hour and time since the last tip). Tips, joins and new private messages go to a reserved activity rail instead of a toast pile. Mid-screen cards remain the only overlay; the rail pauses while a card is up. The floating camera preview is a small picture-in-picture kept below the tab bar.\n\nPrivate messages stay on the side, with a compact conversation list and their own reply box. ⌘K opens a command menu. Cues — short messages such as “say thanks”, “go private” or “slow down” — appear as a large card on Nocturne Streamer and auto-dismiss. When a big spender joins, a whale card shows last tips and fan tier only from verified data. Short pinned fan notes sit next to messages (they are never relayed). End show recap now also lists earnings, top tippers, and fans who asked questions.\n\nNocturne Streamer 1.1.0 displays those cues and adds a themed Sudoku (top bar or Alt+S) for a short break: three difficulties, notes, hints and a timer, generated on the computer with no network. It never covers TYPING, cues, mid-cards, the private bar or the connection pill, and it hides itself when a private show starts or a cue arrives. The board follows the current look, with a small studio flourish and that look's sound pack on a correct digit and on a finish.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.2/Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "cd5d8dc496a361d364b16f93e4799001f1dcc18d22c90afe6f4680461dcdea88",
-      "size": 79000584
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.1.0/Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "d85f6359aa9ec2c27d8503e015ed7eb30a4d5ed9ee0161a10e21783bab0f93c1",
+      "size": 79006028
     }
   },
-  "signature": "PGFdByDByYU8MRh8GwZcr3xjeEUs0OEVboINHxr/gtN1G2yQDGKYkWYyocUKDCaOrJSsgEoIT2nrtrzlJpRNBA=="
+  "signature": "NdZ2PbmgZAWdCjzsjJjV2JjdepFHFm4WsdSiP0mxUZthIFvZV3jlTL115p2P19xyQWmjscEMNC52oet3VGTvDg=="
 }
