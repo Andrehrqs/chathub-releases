@@ -2,17 +2,32 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.9.5)
+## Download (v1.10.0)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.5-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-Setup-1.9.5-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.5-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.5-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz) |
-| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.2/Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.10.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-Setup-1.10.0-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.10.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.10.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.1.0/Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in 1.10.0
+
+- **Show Floor** is the new default Show-mode layout: quieter chrome, one money figure plus an hourly rate in the top bar, and a **pace** readout (tips per hour and time since the last tip). The duplicate session total is gone.
+- Tips, joins and new private messages go to a reserved **activity rail** instead of a toast pile. Mid-screen cards (exclusive / private requests and big tips) remain the only overlay; the rail pauses while a card is up.
+- The floating camera preview is a small picture-in-picture whose size and position are remembered, and it is kept below the tab bar so it cannot cover the tabs.
+- One public Send button and a one-row reply dock. Private messages stay on the side, with a compact name-chip conversation list and a larger thread, plus their own reply box.
+- Spender / whale marks show once per person in the current view. Join notices are shorter. The mid-feed hover island is retired; actions are on right-click or the selected row.
+- Rooms at 1280×800 can be resized with a splitter (the width is remembered). Settings are grouped and searchable.
+- **⌘K** opens a command menu: Check spent, focus, tabs, quick replies, Classic toggle, start/end show, and cues.
+- **Cues** — a strip of short messages (say thanks to a name, go private, slow down, plus custom text) appear as a large, clear card on Nocturne Streamer and auto-dismiss. Relayed over the existing live-view channel, with no platform names, drafts, or secrets. Fan notes are never sent.
+- When a big spender joins, a small **whale card** in the rail shows last tips and fan tier **only from verified data** (this app’s tip records or a successful spent lookup). Anything unverifiable is omitted; old notes are never used as proof of spend.
+- Short **pinned fan notes** appear next to messages. They are stored with the profile (and sync, if it is on) and are never relayed to the streamer screen.
+- **End show** recap now also lists earnings, top tippers, and fans who asked questions.
+- **Nocturne Streamer 1.1.0** displays those cues (auto-dismiss after a few seconds, and they clear if the main app goes offline). The persistent **IN PRIVATE** view from 1.0.2 is unchanged. A themed **Sudoku** is in the top bar (or Alt+S) for a short break: three difficulties, notes, hints and a timer, generated on the computer with no network. It never covers TYPING, cues, mid-cards, the private bar or the connection pill, and it hides itself when a private show starts or a cue arrives. The board follows the current look, with a small studio flourish (paws in Cat Nap, snow in Christmas) and that look's sound pack on a correct digit and on a finish.
 
 ## What's new in 1.9.5
 
