@@ -1,13 +1,13 @@
 {
-  "version": "1.4.0",
-  "date": "2026-12-02T14:38:29.219Z",
-  "notes": "Nocturne Streamer 1.4.0 — live preview from a VDO.Ninja view link\n\nIn Looks, pick “VDO.Ninja view link”, paste a full https://vdo.ninja/?view=… link (or another host you confirm you trust), and turn the preview on. The same small window still moves, resizes and hides, stays under typying, cues, mid-screen cards, the private bar and the connection pill, and is muted unless you turn sound on. The link stays on this computer only and is never sent over the live-view relay. The older Studio PC on this network preview is still available. Lock and Sudoku are unchanged. The main Nocturne app is still 1.11.0.",
+  "version": "1.5.0",
+  "date": "2026-12-02T19:05:27.981Z",
+  "notes": "Nocturne Streamer 1.5.0 — a small viewer count in the top bar (for example SC 41 · CB 22) when the main app can read one. The display stays under typying, cues and mid-screen cards. Streamer 1.4.0 still works with the new main app and simply does not show the counts.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.4.0/Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "0f69fc2b2ba73739f14959123b048245e95792e4a0b6b8bb34a5f43c3dfb148e",
-      "size": 79505980
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.5.0/Nocturne-Streamer-1.5.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "43caefe314eaba4d32ddad20f82b7ee3ac2050b61865f682982a34ba869adb64",
+      "size": 79499992
     }
   },
-  "signature": "FH3cNTR9xXDO1pKvRw+udeWUAlzIjrMXLkEHIjkG3e3rM1xe0TjSqwCkIzVKtalLruo8pNdQoZFb1dqXfAP+AA=="
+  "signature": "zkdxCFNZ2UjnY6lr6sDGeat2jGeT1GE80dnAgzd/6OyZbCwCfzsz6W41BnBMzgogKDvTm87pwR1/ZzFL4DSkDQ=="
 }
