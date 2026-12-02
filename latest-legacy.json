@@ -1,13 +1,13 @@
 {
-  "version": "1.10.0-legacy",
-  "date": "2026-12-02T12:11:46.221Z",
-  "notes": "Nocturne 1.10.0 — Nocturne Streamer 1.1.0\n\nShow Floor is the new default Show-mode layout: quieter chrome, one money figure plus an hourly rate and a pace readout (tips per hour and time since the last tip). Tips, joins and new private messages go to a reserved activity rail instead of a toast pile. Mid-screen cards remain the only overlay; the rail pauses while a card is up. The floating camera preview is a small picture-in-picture kept below the tab bar.\n\nPrivate messages stay on the side, with a compact conversation list and their own reply box. ⌘K opens a command menu. Cues — short messages such as “say thanks”, “go private” or “slow down” — appear as a large card on Nocturne Streamer and auto-dismiss. When a big spender joins, a whale card shows last tips and fan tier only from verified data. Short pinned fan notes sit next to messages (they are never relayed). End show recap now also lists earnings, top tippers, and fans who asked questions.\n\nNocturne Streamer 1.1.0 displays those cues and adds a themed Sudoku (top bar or Alt+S) for a short break: three difficulties, notes, hints and a timer, generated on the computer with no network. It never covers TYPING, cues, mid-cards, the private bar or the connection pill, and it hides itself when a private show starts or a cue arrives. The board follows the current look, with a small studio flourish and that look's sound pack on a correct digit and on a finish.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.11.0-legacy",
+  "date": "2026-12-02T13:12:07.418Z",
+  "notes": "Nocturne 1.11.0 — Nocturne Streamer 1.3.0\n\nThree new looks: Velvet Lounge, Rainy Window, and Retro Terminal. Choose Compact, Normal or Roomy spacing. Make a custom look (saved only if text contrast is at least 4.5:1). A soft mood glow follows the tips. Streamer has the same looks, spacing and custom-look maker. Sudoku stays readable on every look. Show Floor is unchanged.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "00e84fd48589fb24207aa718759ad8912d7c678f490207ccb85e95f21b60a0fa",
-      "size": 79057416
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "be32e92f8478c5ef445e0058f3496faf280dbe742fcbf692273f7659cd4348e6",
+      "size": 79501044
     }
   },
-  "signature": "cZWA696hDld8uPIsptNXNgnFnJJ0Nlrx4G3IzgjF0mCJdP+vhQywWx3yytNbFCcM5V20GL+BriRt/gZXupSRDw=="
+  "signature": "g/PVBkchmOpOhKc+DktaXg9LgKPNBUQPkA0P0XZBOPgJNzMSK5CuMaQVAzpPoZjHTgYR/0yHZvVbUC4kzZvHAg=="
 }
