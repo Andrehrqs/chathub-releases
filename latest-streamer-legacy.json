@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-02T09:34:30.048Z",
+  "notes": "Nocturne Streamer 1.0.0 (macOS 11 Big Sur, Intel)\n\nA separate, lightweight, read-only app. Sign in with the same Synced account as the main Nocturne app. It shows a clean unified view of the rooms, highlights the room that is being typed in, and puts up a large pulsing TYPING banner. The words being typed are never sent.\n\nTip cards, exclusive / private cards, celebrations, themes and sound packs match Nocturne 1.9.2 / 1.9.3. There is no private-messages pane, no accept / decline, and no cam-site login. Esc dismisses a card. The window can be full screen or always on top.\n\nInstall like the other Mac builds (unpack, drag to Applications, right-click > Open). If macOS says the app is damaged, run:\n\nxattr -cr \"/Applications/Nocturne Streamer.app\"\n\nthen right-click > Open again.\n\nThis package will not replace the main Nocturne app, and the main app will not be offered this update. File: Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+  "files": {
+    "x64": {
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.0/Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "af565e62f24b1f1587a915dd31c53b196fc846f72ad191fa2a024e1fb3a345da",
+      "size": 78985976
+    }
+  },
+  "signature": "+4shzJs+aPb1e9Wh5rqQRsqaXN6r1Bz1+avHCiF3fYKM7BMW9X3MOtXtptcnE5P1fmj9USFE4XNxlWkYieFdBw=="
+}
