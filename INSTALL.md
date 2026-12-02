@@ -129,7 +129,7 @@ account. It never opens a cam site and never sees what is being typed.
 
 | Computer | File |
 |---|---|
-| **Intel Mac on macOS 11 Big Sur** (including a Mid/Early 2015 MacBook Pro Retina on 11.7.9) | `Nocturne-Streamer-1.3.2-legacy-mac-intel-Big-Sur-11.tar.xz` |
+| **Intel Mac on macOS 11 Big Sur** (including a Mid/Early 2015 MacBook Pro Retina on 11.7.9) | `Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz` |
 
 Install it the same way as the regular Mac build (unpack, drag to Applications, **right-click
 > Open**). If macOS says the app is damaged, run `xattr -cr "/Applications/Nocturne Streamer.app"`
