@@ -107,7 +107,7 @@ The regular Mac build needs **macOS 13 Ventura** or later. If you are on **macOS
 
 | Computer | File |
 |---|---|
-| **Intel Mac on macOS 11 Big Sur** (including a Mid/Early 2015 MacBook Pro Retina on 11.7.9, the last Big Sur) | `Nocturne-1.11.1-legacy-mac-intel-Big-Sur-11.tar.xz` |
+| **Intel Mac on macOS 11 Big Sur** (including a Mid/Early 2015 MacBook Pro Retina on 11.7.9, the last Big Sur) | `Nocturne-1.11.2-legacy-mac-intel-Big-Sur-11.tar.xz` |
 | Apple Silicon (M1) on macOS 11 Big Sur / 12 Monterey | `Nocturne-1.9.3-legacy-mac-arm64-Big-Sur-11.tar.xz` |
 
 Install it the same way as the regular Mac build (unpack, drag to Applications, **right-click
