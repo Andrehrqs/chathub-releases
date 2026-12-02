@@ -1,13 +1,13 @@
 {
-  "version": "1.11.2-legacy",
-  "date": "2026-12-02T16:49:03.878Z",
-  "notes": "Private messages show up again, including on Stripchat and Chaturbate. Emojis and custom emotes are kept in chat and PMs. Chaturbate public chat splits the sender from the message text.",
+  "version": "1.11.3-legacy",
+  "date": "2026-12-02T17:27:09.875Z",
+  "notes": "Chaturbate room notices and public chat are no longer filed as private messages under a thread named Find. Public lines split the sender from the message using the page nodes. A Copy PM debug control is in the site menu to capture messenger layout without message text.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-1.11.2-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "e6f03cdfc6f52e5e71ed1d610c098b53975851cd74eedf4af6107e3bda8a1d7f",
-      "size": 79500556
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "f17020ff07db01d976dbd75cd6c0d8efd1aec99c7d2e9c69cc6f32c1b2f04263",
+      "size": 79519216
     }
   },
-  "signature": "5LNF1PiD04rKyHGsv4KLNeTY5KLwS3+H445HkSz/aKJFv9winByuLcIul9NPOMgiUCEjTOQfFGCNltaDOqmhAw=="
+  "signature": "PJW2u8vhpAT1t1KzEWmOhKTiMOs94ezO/1JTZH/w9uWhEP59Yg8st9DHM4RCKJPBWDUrYNl8VjEM1Dr9KDxhBQ=="
 }
