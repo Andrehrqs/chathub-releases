@@ -2,16 +2,24 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.9.1)
+## Download (v1.9.2)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.1-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-Setup-1.9.1-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.1-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.1-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.2-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-Setup-1.9.2-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.2-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.2-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around).
+
+## What's new in 1.9.2
+
+- **Each look is now its own product**, not just a recolour. Fonts, shapes, token badges, edge glow, mid-screen request cards, celebrations and sound packs are unique to each theme. Two new looks: **Christmas** (warm yule palette, quiet garland, sleigh-bell pack) and **Cat Nap** (soft peach palette, optional wandering cats along the right-hand edge — turn them off or change the count in Settings).
+- **Sound packs no longer sound alike.** Every theme has a full, distinct set (private-message ping through whale tip, plus exclusive, private and mention). You can keep **Match the look**, pick a pack independently, or assign your own audio file per event. Volume still has a little playback variation so repeats do not feel identical.
+- **The Show-mode top accept bar is gone.** Exclusive requests, private-show requests and big tips appear as a **mid-screen card** (accept / decline, countdown, amount, user and site) that stays clear of the reply box and the side private-messages pane. Cards are queued. Enter accepts and Escape dismisses (both can be turned off in Settings).
+- **Celebrations are unique per look** (sakura petals, casino reels, arcade pixel burst, a biolume whale, a Christmas sleigh fly-by, and so on). Big tips show the mid-screen card *and* the celebration. Exclusive and private requests use the card only — they no longer fill the screen with the tip animation. Epic and whale tips last longer and can add a short camera shake; Reduce Motion still falls back to a banner.
+- **macOS 11 Big Sur (Intel)** still has a **legacy** build of the same app, built with Electron 37. File: `Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz`.
 
 ## What's new in 1.9.1
 
