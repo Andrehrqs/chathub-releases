@@ -1,13 +1,13 @@
 {
-  "version": "1.1.0",
-  "date": "2026-12-02T12:11:46.264Z",
-  "notes": "Nocturne 1.10.0 — Nocturne Streamer 1.1.0\n\nShow Floor is the new default Show-mode layout: quieter chrome, one money figure plus an hourly rate and a pace readout (tips per hour and time since the last tip). Tips, joins and new private messages go to a reserved activity rail instead of a toast pile. Mid-screen cards remain the only overlay; the rail pauses while a card is up. The floating camera preview is a small picture-in-picture kept below the tab bar.\n\nPrivate messages stay on the side, with a compact conversation list and their own reply box. ⌘K opens a command menu. Cues — short messages such as “say thanks”, “go private” or “slow down” — appear as a large card on Nocturne Streamer and auto-dismiss. When a big spender joins, a whale card shows last tips and fan tier only from verified data. Short pinned fan notes sit next to messages (they are never relayed). End show recap now also lists earnings, top tippers, and fans who asked questions.\n\nNocturne Streamer 1.1.0 displays those cues and adds a themed Sudoku (top bar or Alt+S) for a short break: three difficulties, notes, hints and a timer, generated on the computer with no network. It never covers TYPING, cues, mid-cards, the private bar or the connection pill, and it hides itself when a private show starts or a cue arrives. The board follows the current look, with a small studio flourish and that look's sound pack on a correct digit and on a finish.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.2.0",
+  "date": "2026-12-02T12:31:08.780Z",
+  "notes": "Nocturne Streamer 1.2.0 — live preview of the show\n\nThe Streamer app can now show a small, low-delay view of the show as it leaves the studio PC. The PC runs a free local relay (MediaMTX). The Mac plays it over this network only — nothing is sent over the internet, and the preview path never carries chat, typed text, or fan notes.\n\nThe window can be moved, resized or hidden, and it stays under the connection pill, the IN PRIVATE bar, TYPING, cues and mid-screen cards. Sound is off at first. If the PC is off or the relay is unreachable, the window stays calm and says “No signal”, then retries by itself. The rest of the app keeps working.\n\nLooks has a toggle and a field for the PC’s address on this network (or Find on this network). A short setup checklist, a ready MediaMTX config, a start script and a Windows firewall script are attached to this release and also inside the app pack (streamer-preview). Do not point the usual OBS Stream button at the relay, or the public show will stop going to viewers; the checklist covers a second output instead.\n\nThe main Nocturne app is still 1.10.0. This is a Streamer-only release for macOS 11 Big Sur (Intel): Nocturne-Streamer-1.2.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.1.0/Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "d85f6359aa9ec2c27d8503e015ed7eb30a4d5ed9ee0161a10e21783bab0f93c1",
-      "size": 79006028
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.2.0/Nocturne-Streamer-1.2.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "37cc40028f0c18f55eb7ce44247d062461ce6182e0b829ea87a6e693297d0978",
+      "size": 79031704
     }
   },
-  "signature": "NdZ2PbmgZAWdCjzsjJjV2JjdepFHFm4WsdSiP0mxUZthIFvZV3jlTL115p2P19xyQWmjscEMNC52oet3VGTvDg=="
+  "signature": "k84lIeHsHE3gd3dWp/H6UnkWA1PN9eObrjTw8IsOJF4WSLWE22ROysrpaswGNjOAb6xHpPZGRRhbcZ9ybnKXAQ=="
 }

@@ -10,9 +10,16 @@ One window for room chats, tips and private messages. Free, runs on your own com
 | **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.10.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-arm64.tar.xz) |
 | **Mac – Intel**, macOS 13+ | [Nocturne-1.10.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-x64.tar.xz) |
 | **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.10.0/Nocturne-1.10.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
-| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.1.0/Nocturne-Streamer-1.1.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.2.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.2.0/Nocturne-Streamer-1.2.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in Streamer 1.2.0
+
+- **Live preview** of the show as it leaves the studio PC, in a small window on Nocturne Streamer. The PC runs a free local relay (MediaMTX); the Mac plays it over this network only, never over the internet. The window can be moved, resized or hidden, and it stays under the connection pill, the IN PRIVATE bar, TYPING, cues and mid-screen cards.
+- If the PC is off or the relay is unreachable, the window stays calm and says **No signal**, then retries by itself. The rest of the app keeps working. Looks has a toggle and a field for the PC's address on this network (or Find on this network).
+- A short setup checklist and a ready config for the PC are attached to the Streamer 1.2.0 release (and inside the app pack, under `streamer-preview`). Do not point the usual OBS Stream button at the relay, or the public show will stop going to viewers; the checklist covers a second output instead.
+- The main Nocturne app is still **1.10.0**. This is a Streamer-only release.
 
 ## What's new in 1.10.0
 
