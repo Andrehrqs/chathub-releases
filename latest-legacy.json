@@ -1,13 +1,13 @@
 {
-  "version": "1.9.0-legacy",
-  "date": "2026-12-01T22:39:00.626Z",
-  "notes": "macOS 11 Big Sur Intel build of Nocturne 1.9.0 (Electron 37.10.3). Same features as the regular 1.9.0 release, on a separate update feed.",
+  "version": "1.9.1-legacy",
+  "date": "2026-12-02T00:53:32.933Z",
+  "notes": "macOS 11 Big Sur Intel build of Nocturne 1.9.1 (Electron 37.10.3). Same features as the regular 1.9.1 release, on a separate update feed.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "d20b8ffdc1f2e2a4b68bac958d752ceb08abd37d22eaa00ed4922e868bac7e07",
-      "size": 75763180
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "fb42b347ea4c8fe34ac3815e94b627a3f90c57005e883bcc6d1763cf0b6a9037",
+      "size": 76898688
     }
   },
-  "signature": "tZbS48dZaIS0j45bQzyX7y4vjG8LXzBzlOxBcDHNwhkyMbSd/BIIX8pB5QNQqETAqH0kqXE7bBwScGd5bhutAA=="
+  "signature": "YP/vyuMF0tAwjo3W+SyxXTY/EphdLJT+gvJXCd45EamIWvIjsApqmLZPPO7abV4rhF3msIyPi/TANc+cVoM2DA=="
 }
