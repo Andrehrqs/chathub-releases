@@ -2,17 +2,23 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.11.3)
+## Download (v1.12.0)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.11.3-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-Setup-1.11.3-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.11.3-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.11.3-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.11.3-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.12.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-Setup-1.12.0-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.12.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.12.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.12.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 | **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.4.0/Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in 1.12.0
+
+- A **PM** button is on public chat lines (and on a username, the People in the room list, arrivals, and the fan card). After you click it, the app opens that person's private conversation on Stripchat, Chaturbate or Streamate, and focuses the compose box, labelled **PM to &lt;user&gt; on &lt;site&gt;**. You write the message and press Send yourself. Nothing is opened or sent on its own. If the site thread cannot be opened, an error is shown and you can use the full site tab.
+- A stored Chaturbate **find** thread left over from 1.11.2 is removed when the app loads, along with any saved private lines that are room notices, joins, leaves or subject changes. Real conversations are kept. **Delete thread** in the Private pane removes a thread from the app (not from the site).
+- If an installed copy is still on 1.11.3, it should offer this update on its own.
 
 ## What's new in 1.11.3
 
@@ -44,7 +50,7 @@ All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases)
 
 - Live preview can now use a **VDO.Ninja view link**. In Looks, pick that source, paste a full `https://vdo.ninja/?view=…` link (or another host you confirm you trust), and turn the preview on. The same small window still moves, resizes and hides, stays under typying, cues, mid-screen cards, the private bar and the connection pill, and is muted unless you turn sound on.
 - The link is saved only on this computer. It is never sent over the live-view relay. The preview adds low-bandwidth options on its own when the service supports them, and shows a calm No signal message with a retry if the picture is missing.
-- The older **Studio PC on this network** preview is still there if you want it. Lock, Sudoku and the rest of Streamer are unchanged. The main Nocturne app is still **1.11.3**.
+- The older **Studio PC on this network** preview is still there if you want it. Lock, Sudoku and the rest of Streamer are unchanged. The main Nocturne app is **1.12.0**.
 
 ## What's new in Streamer 1.3.2
 
