@@ -2,17 +2,22 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.11.0)
+## Download (v1.11.1)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.11.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-Setup-1.11.0-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.11.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.11.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.11.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.11.1-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-Setup-1.11.1-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.11.1-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.11.1-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.11.1-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-legacy-mac-intel-Big-Sur-11.tar.xz) |
 | **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.4.0/Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in 1.11.1
+
+- Joins are no longer counted as tips. When someone enters the room, that line stays a quiet join in the feed. It does not add to tokens received, the show total, pace, time since the last tip, the whale card, the after-show recap, or tip alerts on the live view.
+- Real tips still count as before, including 1-token tips and amounts written with a comma (for example 1,000).
 
 ## What's new in 1.11.0
 
@@ -26,7 +31,7 @@ All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases)
 
 - Live preview can now use a **VDO.Ninja view link**. In Looks, pick that source, paste a full `https://vdo.ninja/?view=…` link (or another host you confirm you trust), and turn the preview on. The same small window still moves, resizes and hides, stays under typying, cues, mid-screen cards, the private bar and the connection pill, and is muted unless you turn sound on.
 - The link is saved only on this computer. It is never sent over the live-view relay. The preview adds low-bandwidth options on its own when the service supports them, and shows a calm No signal message with a retry if the picture is missing.
-- The older **Studio PC on this network** preview is still there if you want it. Lock, Sudoku and the rest of Streamer are unchanged. The main Nocturne app is still **1.11.0**.
+- The older **Studio PC on this network** preview is still there if you want it. Lock, Sudoku and the rest of Streamer are unchanged. The main Nocturne app is still **1.11.1**.
 
 ## What's new in Streamer 1.3.2
 
