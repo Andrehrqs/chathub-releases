@@ -1,23 +1,23 @@
 {
-  "version": "1.9.2",
-  "date": "2026-12-02T07:42:39.846Z",
-  "notes": "Nocturne 1.9.2 — themes, sounds, celebrations, and mid-screen request cards\n\nEach look is now its own product, not just a recolour. Fonts, shapes, token badges, edge glow, mid-screen request cards, celebrations and sound packs are unique to each theme. Two new looks: Christmas and Cat Nap (optional wandering cats along the right-hand edge; turn them off or change the count in Settings).\n\nSound packs no longer sound alike. Every theme has a full, distinct set. You can keep Match the look, pick a pack independently, or assign your own audio file per event.\n\nThe Show-mode top accept bar is gone. Exclusive requests, private-show requests and big tips appear as a mid-screen card (accept / decline, countdown, amount, user and site) that stays clear of the reply box and the side private-messages pane. Cards are queued. Enter accepts and Escape dismisses (both can be turned off in Settings).\n\nCelebrations are unique per look. Big tips show the mid-screen card and the celebration. Exclusive and private requests use the card only. Epic and whale tips last longer; Reduce Motion still falls back to a banner.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the same app: Nocturne-1.9.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.9.3",
+  "date": "2026-12-02T09:34:29.944Z",
+  "notes": "Nocturne 1.9.3 — live view for Nocturne Streamer\n\nThe main app can now publish a live, minimal view of the rooms over the same Synced account, so the new Nocturne Streamer app can show chat, tip and request cards, and a large TYPING banner for the room that is being typed in. The words being typed are never sent. Private messages, drafts, passwords and cookies stay on the computer that is signed into the cam sites.\n\nA new Settings toggle, “Nocturne Streamer live view”, turns this on (it turns on by itself the first time a Streamer app connects; you can turn it off).\n\nNocturne Streamer is a separate app, with its own installer and update feed, so existing Nocturne installs keep updating as before. It never opens a cam site. Theme, sound pack and volume can be chosen there; cards dismiss with Escape.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-arm64.tar.xz",
-      "sha256": "22f23dc8142b3e76c5f5b70d8eea5f353144065f4d70f031dc6891bb6d7342c3",
-      "size": 85654616
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-arm64.tar.xz",
+      "sha256": "9c84705c2a6581154eebd4ad3e4883d64fb4f4e098b023fe09fe55a70bfbe054",
+      "size": 85647764
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-1.9.2-x64.tar.xz",
-      "sha256": "e84e357d873f581493990a8efd55e91fbc080be1d3c7101f545fece4afdf1be9",
-      "size": 94947132
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-x64.tar.xz",
+      "sha256": "fe265251be1b8ab2c6f9bf471cd23311ecd32550b0094a6193a1744fc6d15ec9",
+      "size": 94968776
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.2/Nocturne-Setup-1.9.2-x64.exe",
-      "sha256": "1cf9a75d8ceb558fbcbbf18dfafad33ff695d3832220585560dbdc8fe4b5543f",
-      "size": 118460471
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-Setup-1.9.3-x64.exe",
+      "sha256": "8eb43466dbd1342b2fae6b600813efabeea4189965dcd3d6739027807f9618df",
+      "size": 118480097
     }
   },
-  "signature": "USJaTq77jtFGgy0qFpxSxLwTTPFtIUWKrT1EWGkFPFrPHkqf6bStiJwLS76YJLLnRDRBTe+15vPhrd2FEzgvCQ=="
+  "signature": "yYbgz8E42STmjpnHM7LnhfoutlhDgAfoDL1CMDy+3GNNU1LbY+2XoX+WCpJaESqoKiTUTpZKQt3UUQTUvSZrBg=="
 }
