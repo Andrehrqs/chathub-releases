@@ -1,23 +1,23 @@
 {
-  "version": "1.11.2",
-  "date": "2026-12-02T16:49:03.832Z",
-  "notes": "Private messages show up again, including on Stripchat and Chaturbate. Emojis and custom emotes are kept in chat and PMs. Chaturbate public chat splits the sender from the message text.",
+  "version": "1.11.3",
+  "date": "2026-12-02T17:27:09.830Z",
+  "notes": "Chaturbate room notices and public chat are no longer filed as private messages under a thread named Find. Public lines split the sender from the message using the page nodes. A Copy PM debug control is in the site menu to capture messenger layout without message text.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-1.11.2-arm64.tar.xz",
-      "sha256": "a3a93d21f2306d4429242949493057e4b3ee265bd694a259ea6fa067e35d8179",
-      "size": 86130860
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-arm64.tar.xz",
+      "sha256": "0f747c18d0b6b6e5469bf521098e5ad873f3985e13a555cb15b48330cbf87537",
+      "size": 86156636
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-1.11.2-x64.tar.xz",
-      "sha256": "327e9b10ad85f56729daabf5b0d62a50daeb73ae8c99c8460fb3ff84abc436d8",
-      "size": 95448176
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-x64.tar.xz",
+      "sha256": "e24dcdc9549e6968fb912645dfd27dbf30fe04ce5b03a6aa2dec561f85f8fe16",
+      "size": 95459748
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-Setup-1.11.2-x64.exe",
-      "sha256": "0da5f139118bc76ad5338a200925dae887076a4c73eda21a4b419ce1de589de6",
-      "size": 118978223
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-Setup-1.11.3-x64.exe",
+      "sha256": "85e5207c2786a159398b4a8d24af644914ae1a78045b50f14c631a128654add5",
+      "size": 118983859
     }
   },
-  "signature": "LxE6D6RThuZ6p4/dFHudy+9XuddWuxHbHXVSupSBdz3DeKlaTW+4AMFg2nmngCIvDT+CQAFgShtnUvsIkz1OCQ=="
+  "signature": "84SLA8aL6D77scqoKjaqZs5GkRFUvaCZzo7msfwMgz9qCm7XKfM6Z0xW0LjzAsXv26y2uI8ltp5+9NWPbbn6AA=="
 }
