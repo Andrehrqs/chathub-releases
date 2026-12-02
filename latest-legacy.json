@@ -1,13 +1,13 @@
 {
-  "version": "1.11.3-legacy",
-  "date": "2026-12-02T17:27:09.875Z",
-  "notes": "Chaturbate room notices and public chat are no longer filed as private messages under a thread named Find. Public lines split the sender from the message using the page nodes. A Copy PM debug control is in the site menu to capture messenger layout without message text.",
+  "version": "1.12.0-legacy",
+  "date": "2026-12-02T17:55:06.039Z",
+  "notes": "PM button on chat lines and usernames (you type and press Send). A leftover Chaturbate find thread from 1.11.2 is cleared on load. Delete thread is in the Private pane.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.3/Nocturne-1.11.3-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "f17020ff07db01d976dbd75cd6c0d8efd1aec99c7d2e9c69cc6f32c1b2f04263",
-      "size": 79519216
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "dba631e339562014f0c1abe2e0d6dbb798127ff3d83674edac3833682c78cbf2",
+      "size": 79514468
     }
   },
-  "signature": "PJW2u8vhpAT1t1KzEWmOhKTiMOs94ezO/1JTZH/w9uWhEP59Yg8st9DHM4RCKJPBWDUrYNl8VjEM1Dr9KDxhBQ=="
+  "signature": "8MkirfaOfpahtBUq0FUYqtRuWxjLTsUjSit6nERyCbL+JUyiz/MhBhdSUmGz7t08vpY65oK2qGVL/mAFGKOgBA=="
 }
