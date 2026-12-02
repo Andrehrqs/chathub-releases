@@ -1,13 +1,13 @@
 {
-  "version": "1.3.1",
-  "date": "2026-12-02T13:46:54.778Z",
-  "notes": "Nocturne Streamer 1.3.1 — always on top, Lock, and a visible update button\n\nThe Streamer window now stays on top by default (including for existing installs), at the strongest macOS window level, on every workspace and over full-screen apps. It puts itself back after being buried, after a display change, or after the computer wakes. An optional Lock covers the screen; leave it with Control-Option-Shift-L (Escape and Full screen will not leave Lock). The top bar shows the app version, with Check for updates / Update now using the Streamer feed. The main Nocturne app is still 1.11.0.",
+  "version": "1.3.2",
+  "date": "2026-12-02T14:10:08.020Z",
+  "notes": "Nocturne Streamer 1.3.2 — visible Unlock, in-place update check\n\nWhile Lock is on, a small Unlock button stays in the top-right corner (above typying, cues and mid-screen cards). Hold it for about 2 seconds to leave Lock, or press Control-Option-Shift-L. Check for updates in the top bar now runs there and shows Checking…, Up to date vX, Update ready (with Update now), or Download failed (with Retry). It no longer opens Looks. Looks still has its own copy. The main Nocturne app is still 1.11.0.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.1/Nocturne-Streamer-1.3.1-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "58b00514559c5711c234d128dc92f303a4bb147391e0006b7ec540968e620ad3",
-      "size": 79483508
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.2/Nocturne-Streamer-1.3.2-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "85a352be1071931efe9df67aad69e1cf65d4b367f727aee78dfbaf0ac7619e04",
+      "size": 79495320
     }
   },
-  "signature": "w+WBb634oZ55xjIE0flhu48Ld1qDJ0q2BiQQbuikxo2WXEvIpkihEOl4AVYPGUdtlEjnZ6+YHc6Gymr7eiI3DA=="
+  "signature": "b4SWZIVCW6SWyUdKfzUENdpGsFD5CVITuMFpdTJUMuzM29lv/iSk0/nndc/k3kaLl9YeaRjM002fl8tYuRFOCA=="
 }
