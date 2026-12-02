@@ -1,13 +1,13 @@
 {
-  "version": "1.11.0-legacy",
-  "date": "2026-12-02T13:12:07.418Z",
-  "notes": "Nocturne 1.11.0 — Nocturne Streamer 1.3.0\n\nThree new looks: Velvet Lounge, Rainy Window, and Retro Terminal. Choose Compact, Normal or Roomy spacing. Make a custom look (saved only if text contrast is at least 4.5:1). A soft mood glow follows the tips. Streamer has the same looks, spacing and custom-look maker. Sudoku stays readable on every look. Show Floor is unchanged.",
+  "version": "1.11.1-legacy",
+  "date": "2026-12-02T15:42:15.643Z",
+  "notes": "Nocturne 1.11.1 — joins are not counted as tips\n\nWhen someone enters the room, that line stays a quiet join. It is not added to tokens received, the show total, pace, time since the last tip, the whale card, the after-show recap, or tip alerts on the live view. Real tips still count as before, including 1-token tips and amounts written with a comma (for example 1,000).",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "be32e92f8478c5ef445e0058f3496faf280dbe742fcbf692273f7659cd4348e6",
-      "size": 79501044
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "01c686232a563165affbd675287cc29b07aa2da069f48013e8d21c56923b5668",
+      "size": 79501096
     }
   },
-  "signature": "g/PVBkchmOpOhKc+DktaXg9LgKPNBUQPkA0P0XZBOPgJNzMSK5CuMaQVAzpPoZjHTgYR/0yHZvVbUC4kzZvHAg=="
+  "signature": "bSNmD8jMFCjimB3e1oWapfPwVgdK5oi1fBSUjjDgOYo7WCB+vxu5xivSsglaHGiRm2enAvNRpcM4MksGQdZpCw=="
 }
