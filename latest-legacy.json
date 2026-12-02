@@ -1,13 +1,13 @@
 {
-  "version": "1.9.4-legacy",
-  "date": "2026-12-02T10:08:49.615Z",
-  "notes": "Nocturne 1.9.4 — Nocturne Streamer 1.0.1\n\nNocturne Streamer now splits public chat and private messages into two areas. Platform names (Chaturbate, Stripchat, and the rest) are no longer shown; rooms are told apart with a small colour dot.\n\nWhen you type in a private message, the Streamer banner says TYPING to that person (the username only — the words being typed are never sent) and that thread is highlighted, including your own sent messages. Typing in public chat still shows a plain TYPING banner, with public chat highlighted.\n\nTip lines and big-tip cards on Streamer show both the token amount and the US-dollar price (for example 300 tokens · $15.00), using the same conversion as the main app.\n\nThe live-view relay in the main app now sends private-message thread lines and the typying recipient. Drafts, cookies and secrets are still not sent. Existing Nocturne installs keep using the same update feeds as before.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.4-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.1-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.9.5-legacy",
+  "date": "2026-12-02T10:53:38.223Z",
+  "notes": "Nocturne 1.9.5 — Nocturne Streamer 1.0.2\n\nWhen a private show starts, Nocturne Streamer now stays in that show: a clear IN PRIVATE bar appears at the top (with the other person's username, never a platform name), and the screen shows only the messages from that private — including your own. Public chat and the private-messages list are hidden until the show ends, then the usual split view comes back on its own.\n\nTyping during a private show still raises a plain TYPING banner and highlights that private feed. The words being typed are never sent. Tips still pop up with both the token amount and the US-dollar price (for example 300 tokens · $15.00).\n\nThe live-view relay in the main app now also sends whether a private show is on, and keeps that state renewed on the heartbeat. Drafts, cookies and secrets are still not sent. If the end event is missed or the main app goes offline, Streamer leaves the private view automatically so it cannot get stuck. Existing Nocturne installs keep using the same update feeds as before.\n\nmacOS 11 Big Sur (Intel) still has a legacy build of the main app: Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz. Nocturne Streamer for the same computers is published separately as Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.4/Nocturne-1.9.4-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "40b6acfd2de15315c8da1ac3c93fd8ad1d755b3c07c6c7b4e3df5693b503a9dc",
-      "size": 79027952
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.5/Nocturne-1.9.5-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "acf3a60fd9a67583ea0e47f5d2a40857159d64904aeeed7ca19975756cf03a62",
+      "size": 79039172
     }
   },
-  "signature": "1C9tYoYSli/NnNvAcZskYuRaureYznFnuKSzCDV6Lbef34WQ6iUoiy990TV93/z6AZ4XGRqt8k1hzzqZ3G9lCg=="
+  "signature": "iWkPwerMQ4qxL4hUySib5+qzYSEXaLxGews2y+1SBfcH/iV05hy8qvt6X6eiIZR2sjjYMyN9dlx+fVbvX3QeBw=="
 }
