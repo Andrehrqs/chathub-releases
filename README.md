@@ -10,7 +10,7 @@ One window for room chats, tips and private messages. Free, runs on your own com
 | **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.11.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-arm64.tar.xz) |
 | **Mac – Intel**, macOS 13+ | [Nocturne-1.11.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-x64.tar.xz) |
 | **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.11.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.0/Nocturne-1.11.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
-| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.3.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.0/Nocturne-Streamer-1.3.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.3.1-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.1/Nocturne-Streamer-1.3.1-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
 
@@ -21,6 +21,12 @@ All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases)
 - **Make a custom look** in Settings (and in Streamer's Looks): pick a name, a base look, colours, corner roundness and a frame. The look is saved only if text and muted text meet a 4.5:1 contrast against the background (up to eight custom looks). Custom looks stay on the computer they were made on; they are not sent over the live-view relay.
 - **Mood glow** is a soft edge light that warms as tips pick up (quiet, warm, hot, peak) and fades when it is quiet. It can be turned off, and it stays off when Reduce Motion is on. Short tip-edge flashes still play as before.
 - Sudoku in Streamer follows every new look, including custom ones: large clear digits, given versus entered colours kept distinct, and contrast at or above 4.5:1.
+
+## What's new in Streamer 1.3.1
+
+- The Streamer window now stays **on top** by default, including for existing installs, using the strongest macOS window level, and it can appear on every workspace and over full-screen apps. It puts itself back if it is buried, after a display change, or after the computer wakes. You can still turn "On top" off after this version, and that choice is kept.
+- Optional **Lock** covers the screen (and the dock and menu bar on a Mac when the system allows it, including Big Sur). It cannot be left with Escape or Full screen. Leave it with **Control-Option-Shift-L**. Sudoku and the live preview keep working and do not grab the keyboard when the window re-asserts itself.
+- The top bar shows the app version, with a visible **Check for updates** / **Update now** control (also under Looks). It uses the Streamer feed, shows the current version and status, and installs then reopens. The main Nocturne app is still **1.11.0**.
 
 ## What's new in Streamer 1.3.0
 
