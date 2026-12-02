@@ -1,13 +1,13 @@
 {
-  "version": "1.12.1-legacy",
-  "date": "2026-12-02T19:05:27.944Z",
-  "notes": "Room viewer counts on the Show Floor bar and in show stats, sent to Streamer 1.5.0. Copy viewers debug in the site menu. Stripchat open messenger windows and the in-room Private tab are read (name from the header; date rows skipped). Chaturbate inbox threads (sender, unread, latest line) appear in the Private pane without opening a conversation. Copy PM debug lists panel and thread-list structure, no message text. Streamer 1.4.0 still works with this app.",
+  "version": "1.12.2-legacy",
+  "date": "2026-12-02T19:27:59.125Z",
+  "notes": "New PM in the Private pane: type or pick a username and site (Stripchat and Chaturbate equally; Streamate uses the same open path). The app opens or starts the conversation in the background and focuses the compose box. Existing PM buttons do the same. You press Send yourself; nothing is auto-sent. A clear error if the site refuses. Chaturbate open conversations are read with tolerant data-testid selectors (messageList, bubbles, composer); Copy PM debug lists those testid names. New incoming threads can be opened quietly and slowly in the background so history can be read, without stealing the compose box or sending.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "35afa194bfda0c26a6b8757e306401e5d4d75a3d4bb9d2740c960ff9048bafd9",
-      "size": 79525476
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-1.12.2-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "7eb1cfd4a89ad7ffd0fbdafef1a429e41d095609688d5264406388b7eb5c06e8",
+      "size": 79530696
     }
   },
-  "signature": "EAM2HT+MtjqcivN218BqedM4di5IwPhD+wWabVVWawh2YQeH4MjqBpRdjYQBsDI5SAUWdiYFctmKMG5jyMBtBw=="
+  "signature": "NIW+pYySkRtXlYBygfG26RcJI+l3SMZX7Km5tCHcL8zGvtZM0RYANYypYrjqJvmqRXCsQMUKwjojJbchuDfjBw=="
 }
