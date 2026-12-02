@@ -2,17 +2,23 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.9.3)
+## Download (v1.9.4)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.3-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-Setup-1.9.3-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.3-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.3-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.3/Nocturne-1.9.3-legacy-mac-intel-Big-Sur-11.tar.xz) |
-| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.0/Nocturne-Streamer-1.0.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.4-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.4/Nocturne-Setup-1.9.4-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.4-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.4/Nocturne-1.9.4-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.4-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.4/Nocturne-1.9.4-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.4-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.4/Nocturne-1.9.4-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.0.1-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.1/Nocturne-Streamer-1.0.1-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in 1.9.4
+
+- **Nocturne Streamer 1.0.1** is a clearer read-only live view: public chat and private messages are split into two areas. Platform names are gone (rooms are told apart with a small colour dot). When someone is typing in a private message, the banner says **TYPING to** that person (username only — the words being typed are never sent) and that thread is highlighted, including your own sent messages.
+- Tip lines and big-tip cards on Streamer show both the token amount and the US-dollar price (for example **300 tokens · $15.00**), using the same conversion as the main app.
+- The main app’s live-view relay now sends private-message thread lines (including your own) and the typying recipient, still with no drafts, cookies, or secrets.
 
 ## What's new in 1.9.3
 
