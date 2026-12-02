@@ -1,23 +1,23 @@
 {
-  "version": "1.12.1",
-  "date": "2026-12-02T19:05:27.896Z",
-  "notes": "Room viewer counts on the Show Floor bar and in show stats, sent to Streamer 1.5.0. Copy viewers debug in the site menu. Stripchat open messenger windows and the in-room Private tab are read (name from the header; date rows skipped). Chaturbate inbox threads (sender, unread, latest line) appear in the Private pane without opening a conversation. Copy PM debug lists panel and thread-list structure, no message text. Streamer 1.4.0 still works with this app.",
+  "version": "1.12.2",
+  "date": "2026-12-02T19:27:59.082Z",
+  "notes": "New PM in the Private pane: type or pick a username and site (Stripchat and Chaturbate equally; Streamate uses the same open path). The app opens or starts the conversation in the background and focuses the compose box. Existing PM buttons do the same. You press Send yourself; nothing is auto-sent. A clear error if the site refuses. Chaturbate open conversations are read with tolerant data-testid selectors (messageList, bubbles, composer); Copy PM debug lists those testid names. New incoming threads can be opened quietly and slowly in the background so history can be read, without stealing the compose box or sending.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-arm64.tar.xz",
-      "sha256": "678e4bf5560d6a83668aa629154df9fcaa9c9f64f40061a19564537e1d8316ca",
-      "size": 86151348
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-1.12.2-arm64.tar.xz",
+      "sha256": "489bdd941a14d062b22ba279b147f924d9eae8c5f682d6596009c6961ae570b0",
+      "size": 86156600
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-x64.tar.xz",
-      "sha256": "27460a2156242a02221c63143a51cba42feb016d9c267814559a5bef431d70fb",
-      "size": 95470680
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-1.12.2-x64.tar.xz",
+      "sha256": "f14680c180977013f59855507096808fa98e7fb67c302009970e9fbc8eab4154",
+      "size": 95470684
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-Setup-1.12.1-x64.exe",
-      "sha256": "a104125021de499a1ca1acd235bfdd2e0d3b19ff6c46a10b440e399ae6324d56",
-      "size": 118996217
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-Setup-1.12.2-x64.exe",
+      "sha256": "87565e462815281f8130e0a05a5dda782557da757cd501e03aa8527575541e10",
+      "size": 118999197
     }
   },
-  "signature": "Lt4TjpZgH7rxUmvI0OzUCPoPKxkOnBoaQChcMO2+jWx+o5C7kuuGxE8PY7RIcFqXL4m6gFheWfxeigQAOpFXCQ=="
+  "signature": "/4l1ZFYsM+7wCVX0HkecN5JIUxQ5N6eF2w+LD+buzWm3NEhRow8fkyAxXWrk3L7CAcaSYJcqB2lGzh//H29TBw=="
 }
