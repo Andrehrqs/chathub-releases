@@ -1,13 +1,13 @@
 {
-  "version": "1.12.0-legacy",
-  "date": "2026-12-02T17:55:06.039Z",
-  "notes": "PM button on chat lines and usernames (you type and press Send). A leftover Chaturbate find thread from 1.11.2 is cleared on load. Delete thread is in the Private pane.",
+  "version": "1.12.1-legacy",
+  "date": "2026-12-02T19:05:27.944Z",
+  "notes": "Room viewer counts on the Show Floor bar and in show stats, sent to Streamer 1.5.0. Copy viewers debug in the site menu. Stripchat open messenger windows and the in-room Private tab are read (name from the header; date rows skipped). Chaturbate inbox threads (sender, unread, latest line) appear in the Private pane without opening a conversation. Copy PM debug lists panel and thread-list structure, no message text. Streamer 1.4.0 still works with this app.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "dba631e339562014f0c1abe2e0d6dbb798127ff3d83674edac3833682c78cbf2",
-      "size": 79514468
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "35afa194bfda0c26a6b8757e306401e5d4d75a3d4bb9d2740c960ff9048bafd9",
+      "size": 79525476
     }
   },
-  "signature": "8MkirfaOfpahtBUq0FUYqtRuWxjLTsUjSit6nERyCbL+JUyiz/MhBhdSUmGz7t08vpY65oK2qGVL/mAFGKOgBA=="
+  "signature": "EAM2HT+MtjqcivN218BqedM4di5IwPhD+wWabVVWawh2YQeH4MjqBpRdjYQBsDI5SAUWdiYFctmKMG5jyMBtBw=="
 }
