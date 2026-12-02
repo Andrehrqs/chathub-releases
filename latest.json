@@ -1,23 +1,23 @@
 {
-  "version": "1.11.1",
-  "date": "2026-12-02T15:42:15.594Z",
-  "notes": "Nocturne 1.11.1 — joins are not counted as tips\n\nWhen someone enters the room, that line stays a quiet join. It is not added to tokens received, the show total, pace, time since the last tip, the whale card, the after-show recap, or tip alerts on the live view. Real tips still count as before, including 1-token tips and amounts written with a comma (for example 1,000).",
+  "version": "1.11.2",
+  "date": "2026-12-02T16:49:03.832Z",
+  "notes": "Private messages show up again, including on Stripchat and Chaturbate. Emojis and custom emotes are kept in chat and PMs. Chaturbate public chat splits the sender from the message text.",
   "files": {
     "arm64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-arm64.tar.xz",
-      "sha256": "fd712bdc2cca976014dad5e1fe218d9c95be5a51e609361ed122f3b4551a1724",
-      "size": 86153448
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-1.11.2-arm64.tar.xz",
+      "sha256": "a3a93d21f2306d4429242949493057e4b3ee265bd694a259ea6fa067e35d8179",
+      "size": 86130860
     },
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-1.11.1-x64.tar.xz",
-      "sha256": "a0ff6436bdfbcd443354de303fe3a943fc89dc98d7c13f3b84a5b06b1e3b5680",
-      "size": 95448428
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-1.11.2-x64.tar.xz",
+      "sha256": "327e9b10ad85f56729daabf5b0d62a50daeb73ae8c99c8460fb3ff84abc436d8",
+      "size": 95448176
     },
     "win-x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.1/Nocturne-Setup-1.11.1-x64.exe",
-      "sha256": "c426044cb35340ad3bebbdfdc510d986e418908a2a703ae4a77ae01f0d53fed6",
-      "size": 118974750
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/v1.11.2/Nocturne-Setup-1.11.2-x64.exe",
+      "sha256": "0da5f139118bc76ad5338a200925dae887076a4c73eda21a4b419ce1de589de6",
+      "size": 118978223
     }
   },
-  "signature": "8u09LKLEtGafeK0qDGpYTwb9mkpi3CkQkYKKEzlLmo66m2yVLleEHqEBFsJ71RcwZDq3oJoOkTzhACeYuWRUDg=="
+  "signature": "LxE6D6RThuZ6p4/dFHudy+9XuddWuxHbHXVSupSBdz3DeKlaTW+4AMFg2nmngCIvDT+CQAFgShtnUvsIkz1OCQ=="
 }
