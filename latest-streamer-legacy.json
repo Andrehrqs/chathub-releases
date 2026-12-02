@@ -1,13 +1,13 @@
 {
-  "version": "1.0.1",
-  "date": "2026-12-02T10:08:49.651Z",
-  "notes": "Nocturne Streamer 1.0.1 (macOS 11 Big Sur, Intel)\n\nPublic chat and private messages are now split into two areas. Platform names are gone. When the main app is typying in a private message, the banner says TYPING to that person and that thread is highlighted, including your own sent messages. Typing in public chat shows a plain TYPING banner.\n\nTip lines and big-tip cards show both the token amount and the US-dollar price (for example 300 tokens · $15.00).\n\nInstall like the other Mac builds (unpack, drag to Applications, right-click > Open). If macOS says the app is damaged, run:\n\nxattr -cr \"/Applications/Nocturne Streamer.app\"\n\nthen right-click > Open again.\n\nThis package will not replace the main Nocturne app, and the main app will not be offered this update. File: Nocturne-Streamer-1.0.1-legacy-mac-intel-Big-Sur-11.tar.xz",
+  "version": "1.0.2",
+  "date": "2026-12-02T10:53:38.259Z",
+  "notes": "Nocturne Streamer 1.0.2 (macOS 11 Big Sur, Intel)\n\nDuring a private show the screen now stays on that show: a clear IN PRIVATE bar, and only the messages from that private (including your own). Public chat and the private-messages list are hidden until the show ends, then the usual split view returns on its own. Typing still shows a plain TYPING banner. Tips still show tokens and the US-dollar price. If the end event is missed or the main app goes offline, this view cannot get stuck.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.1/Nocturne-Streamer-1.0.1-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "770b82af8c614111074a877b8cde6874bdf373535107dab28811f653ac72ad3a",
-      "size": 79003176
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.0.2/Nocturne-Streamer-1.0.2-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "cd5d8dc496a361d364b16f93e4799001f1dcc18d22c90afe6f4680461dcdea88",
+      "size": 79000584
     }
   },
-  "signature": "gJStBk/2vniZjmhdGRII3SW/ZNVPfgKXcYDq96/mjDOjJK7T5oA3VLUJAFKu8CHbdWd5pRspEv/EKAhcSlCBAQ=="
+  "signature": "PGFdByDByYU8MRh8GwZcr3xjeEUs0OEVboINHxr/gtN1G2yQDGKYkWYyocUKDCaOrJSsgEoIT2nrtrzlJpRNBA=="
 }
