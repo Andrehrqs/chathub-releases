@@ -2,17 +2,23 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.12.0)
+## Download (v1.12.1)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.12.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-Setup-1.12.0-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.12.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.12.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.12.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.0/Nocturne-1.12.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
-| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.4.0/Nocturne-Streamer-1.4.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.12.1-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-Setup-1.12.1-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.12.1-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.12.1-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.12.1-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.1/Nocturne-1.12.1-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.5.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.5.0/Nocturne-Streamer-1.5.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in 1.12.1
+
+- The number of people in the room is shown in the Show Floor top bar and in show stats, per site, and it is sent to Nocturne Streamer 1.5.0. Counts are read from the page (for example "41 viewers" or "1.2k watching", a labelled counter, or a count in the page's own data). Classic HUD still shows them too. Older Streamer 1.4.0 keeps working with this app: it simply ignores the new count field.
+- **Copy viewers debug** in the site menu (⋯) dumps how the count was read (selectors and structure only; page text is replaced by length).
+- Stripchat private messages: the in-page messenger window (`.messenger-chat`) and the in-room Private tab are read when they are already open. The fan's name comes from the chat header, incoming and own bubbles are told apart, and date separators are skipped. You type and press Send in Nocturne yourself; nothing is sent on its own. If the usual thread list is not recognised, an open conversation is still read from a compose box and message bubbles. **Copy reader debug** and **Copy PM debug** list each matched PM panel's tag, class, role and child structure (no message text). Header menus and notification popovers are ignored. Chaturbate's inbox (`data-testid="inbox"` / `threadListScrollable`) is read the same way: sender, unread badge and latest line appear in the Private pane even if no conversation is open. **Copy PM debug** lists thread-list row structure and messaging `data-testid` names (no message text). The reader may also pick up private messages from the page's own data when that is available; it never sends cookies or tokens.
 
 ## What's new in 1.12.0
 
@@ -45,6 +51,10 @@ All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases)
 - **Make a custom look** in Settings (and in Streamer's Looks): pick a name, a base look, colours, corner roundness and a frame. The look is saved only if text and muted text meet a 4.5:1 contrast against the background (up to eight custom looks). Custom looks stay on the computer they were made on; they are not sent over the live-view relay.
 - **Mood glow** is a soft edge light that warms as tips pick up (quiet, warm, hot, peak) and fades when it is quiet. It can be turned off, and it stays off when Reduce Motion is on. Short tip-edge flashes still play as before.
 - Sudoku in Streamer follows every new look, including custom ones: large clear digits, given versus entered colours kept distinct, and contrast at or above 4.5:1.
+
+## What's new in Streamer 1.5.0
+
+- A small, dark viewer count (for example `SC 41 · CB 22`) sits in the top bar next to the connection state when the main app can read a count. It stays under typying, cues and mid-screen cards. Streamer 1.4.0 still works with the new main app and simply does not show the counts.
 
 ## What's new in Streamer 1.4.0
 
