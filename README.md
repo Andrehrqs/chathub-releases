@@ -2,16 +2,26 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.9.0)
+## Download (v1.9.1)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.0-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-Setup-1.9.0-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.0-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.0-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.0/Nocturne-1.9.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.9.1-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-Setup-1.9.1-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.9.1-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.9.1-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.9.1/Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around).
+
+## What's new in 1.9.1
+
+- **Themes stay put**: a look no longer snaps back to Nocturne when settings sync from another computer. Each setting now keeps its own timestamp. Classic layout and the streamer TYPING overlay stay on the computer where you set them.
+- **Theme polish**: helper text meets WCAG AA contrast (4.5:1) on every look. Neon Send uses dark type on the pink button. The Show-mode reply dock stays on screen when the chat is long. Incoming request cards sit above the dock so they no longer cover Send. Celebrations sit in the middle of the screen, above the camera and chat.
+- **New sound packs**: every look has its own synthesised stereo pack (a shared motif that grows from a short private-message ping into longer big, epic and whale phrases). Exclusive requests have a distinct siren-fanfare, not a tip shower. Volume is per category, with a little playback variation so repeats do not feel identical.
+- **Celebrations** for big and epic tips, and for exclusive requests: a full-screen, click-through animation that auto-dismisses after a few seconds, queued so they do not overlap, and a banner-only mode when Reduce Motion is on. Exclusive uses a slow gold edge pulse, not confetti. Settings has a toggle, intensity, and test buttons.
+- **Show-mode private-message box** at the bottom of the side panel. Enter sends, Shift+Enter starts a new line, using the same send path as before. The thread header keeps **Check spent** and **Profile**; hover a name for fan peek. Quick replies insert into the box you are focused in. Keys 1–9 still only fire when you are not typing in a box.
+- **Live TYPING signal** between computers that share the same Synced account. The word is **TYPING**. Turn the overlay on only on the streamer screen (Settings), not on the computer you type on. Place the overlay on the streamer's monitor, not inside the OBS capture, if you do not want it in the stream. Content protection is on by default. No message text is sent.
+- **macOS 11 Big Sur (Intel)** still has a **legacy** build of the same app, built with Electron 37. File: `Nocturne-1.9.1-legacy-mac-intel-Big-Sur-11.tar.xz`.
 
 ## What's new in 1.9.0
 
