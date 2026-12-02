@@ -1,13 +1,13 @@
 {
-  "version": "1.2.0",
-  "date": "2026-12-02T12:31:08.780Z",
-  "notes": "Nocturne Streamer 1.2.0 — live preview of the show\n\nThe Streamer app can now show a small, low-delay view of the show as it leaves the studio PC. The PC runs a free local relay (MediaMTX). The Mac plays it over this network only — nothing is sent over the internet, and the preview path never carries chat, typed text, or fan notes.\n\nThe window can be moved, resized or hidden, and it stays under the connection pill, the IN PRIVATE bar, TYPING, cues and mid-screen cards. Sound is off at first. If the PC is off or the relay is unreachable, the window stays calm and says “No signal”, then retries by itself. The rest of the app keeps working.\n\nLooks has a toggle and a field for the PC’s address on this network (or Find on this network). A short setup checklist, a ready MediaMTX config, a start script and a Windows firewall script are attached to this release and also inside the app pack (streamer-preview). Do not point the usual OBS Stream button at the relay, or the public show will stop going to viewers; the checklist covers a second output instead.\n\nThe main Nocturne app is still 1.10.0. This is a Streamer-only release for macOS 11 Big Sur (Intel): Nocturne-Streamer-1.2.0-legacy-mac-intel-Big-Sur-11.tar.xz.",
+  "version": "1.3.0",
+  "date": "2026-12-02T13:12:07.461Z",
+  "notes": "Nocturne Streamer 1.3.0 — skins\n\nThe same three new looks, Compact / Normal / Roomy spacing, mood glow, and a custom-look maker as the main 1.11.0 app. Sudoku stays readable on every look. Live preview from 1.2.0 is unchanged.",
   "files": {
     "x64": {
-      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.2.0/Nocturne-Streamer-1.2.0-legacy-mac-intel-Big-Sur-11.tar.xz",
-      "sha256": "37cc40028f0c18f55eb7ce44247d062461ce6182e0b829ea87a6e693297d0978",
-      "size": 79031704
+      "url": "https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.3.0/Nocturne-Streamer-1.3.0-legacy-mac-intel-Big-Sur-11.tar.xz",
+      "sha256": "b17be24d673c703e72cb04a62d49d64afde883bd60d8f889ee41f6c5f1822581",
+      "size": 79478916
     }
   },
-  "signature": "k84lIeHsHE3gd3dWp/H6UnkWA1PN9eObrjTw8IsOJF4WSLWE22ROysrpaswGNjOAb6xHpPZGRRhbcZ9ybnKXAQ=="
+  "signature": "ez2chiKC1BSR4UQz10B8gGhZxUSY3eytjYJrWivwnIZi8oxBJiJC0Wm8jlFdlVQFpluM1OshgcSHDcf7BPE/Aw=="
 }
