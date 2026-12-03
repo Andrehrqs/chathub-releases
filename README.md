@@ -2,17 +2,24 @@
 
 One window for room chats, tips and private messages. Free, runs on your own computer. An account is optional, for using the same data on several computers.
 
-## Download (v1.12.2)
+## Download (v1.12.3)
 
 | Computer | Download |
 |---|---|
-| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.12.2-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-Setup-1.12.2-x64.exe) |
-| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.12.2-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-1.12.2-arm64.tar.xz) |
-| **Mac – Intel**, macOS 13+ | [Nocturne-1.12.2-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-1.12.2-x64.tar.xz) |
-| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.12.2-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.2/Nocturne-1.12.2-legacy-mac-intel-Big-Sur-11.tar.xz) |
+| **Windows 10 / 11** (64-bit) | [Nocturne-Setup-1.12.3-x64.exe](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.3/Nocturne-Setup-1.12.3-x64.exe) |
+| **Mac – Apple Silicon** (M1–M4), macOS 13+ | [Nocturne-1.12.3-arm64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.3/Nocturne-1.12.3-arm64.tar.xz) |
+| **Mac – Intel**, macOS 13+ | [Nocturne-1.12.3-x64.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.3/Nocturne-1.12.3-x64.tar.xz) |
+| **Intel Mac on macOS 11 Big Sur** (including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-1.12.3-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/v1.12.3/Nocturne-1.12.3-legacy-mac-intel-Big-Sur-11.tar.xz) |
 | **Nocturne Streamer** (Intel Mac on macOS 11 Big Sur, including an Early 2015 MacBook Pro Retina on 11.7.9) | [Nocturne-Streamer-1.5.0-legacy-mac-intel-Big-Sur-11.tar.xz](https://github.com/Andrehrqs/chathub-releases/releases/download/vstreamer-1.5.0/Nocturne-Streamer-1.5.0-legacy-mac-intel-Big-Sur-11.tar.xz) |
 
 All versions: [Releases](https://github.com/Andrehrqs/chathub-releases/releases). After installing, the main app updates itself. The Big Sur build has its own update feed, so a regular macOS 13+ install will not be offered the legacy package (and the other way around). Nocturne Streamer is a separate app with its own feed.
+
+## What's new in 1.12.3
+
+- Sending a private message from Nocturne is more reliable on Stripchat, Chaturbate and Streamate. The text is typed into the site's real compose box (on Stripchat, `.content-controls-anchor` / ChatInput or the in-room Private tab) and the site's own Send control is used, only when you press Send. Nothing is sent on its own.
+- If a step fails (conversation not opened, message box not found, the site did not keep the text, Send not found or the message did not go out), a clear error is shown with the reason.
+- **Copy PM send debug** in the site menu (⋯) records which step ran (found the input? typed? Send clicked? echo seen?) without including message text, so one paste is enough to fix the next miss.
+- If an installed copy is still on 1.12.2, it should offer this update on its own.
 
 ## What's new in 1.12.2
 
